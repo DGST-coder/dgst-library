@@ -1,0 +1,20 @@
+{
+  "videoId": "O5EOHY5XWEc",
+  "status": "draft",
+  "basis": "description",
+  "basisNote": "Prepared only from the video's own YouTube description (no transcript imported yet). Legal accuracy has not been reviewed by DGST.",
+  "generatedBy": "Claude (prototype example, hand-checked against the description)",
+  "generatedAt": "2026-12-20",
+  "summary": "SV Sir's checklist before arguing a GST demand on merits: is the officer competent, are the statutory preconditions of Sections 73/74/74A met, is each period within limitation, and has binding Supreme Court / jurisdictional High Court law been followed.",
+  "notes": "Key points stated in the video description\n\n1. Examine jurisdiction first: Proper Officer for that function, required authorisation, statutory conditions of Sections 73/74/74A, and limitation.\n2. Sections 73, 74 and 74A deal with tax not paid or short paid, erroneous refund and ITC wrongly availed or utilised. An e-way bill issue or stock difference does not by itself result in a demand; the tax consequence must first be established.\n3. Limitation must be checked separately for each period. A time-barred year does not get fresh life by being clubbed with another year.\n4. Judicial discipline: Supreme Court law is binding; a jurisdictional High Court judgment must be followed by authorities within its territory unless stayed, overruled or contrary to a binding Supreme Court decision.\n5. Apply the same checks during audit.",
+  "chapters": [],
+  "quiz": [
+    { "q": "A single notice covers three financial years. How should limitation be examined?", "options": ["Only for the latest year", "Only for the earliest year", "Separately for each year", "Limitation does not apply to multi-year notices"], "answer": 2, "explanation": "The description says limitation has to be checked independently for each period; a time-barred year cannot get fresh life by clubbing." },
+    { "q": "Does an e-way bill violation, by itself, justify a demand under Sections 73/74/74A according to the description?", "options": ["Yes, always", "No, the officer must first establish the tax consequence the section contemplates", "Only if the goods are seized", "Only under Section 74A"], "answer": 1, "explanation": "The description says every e-way bill issue or stock difference cannot automatically result in a demand under these provisions." },
+    { "q": "When must authorities follow a jurisdictional High Court judgment, as per the description?", "options": ["Only if the Department accepts it", "Always, unless it is stayed, overruled or there is a contrary binding Supreme Court decision", "Only after the SLP is decided", "Never, only Supreme Court judgments bind"], "answer": 1, "explanation": "The description sets out this rule of judicial discipline." }
+  ],
+  "practical": [
+    { "q": "List the four threshold questions the video suggests you ask before drafting a reply on merits.", "hint": "Competence of the officer; statutory preconditions; limitation for each period; binding SC / jurisdictional HC law." }
+  ],
+  "legalUpdate": null
+}

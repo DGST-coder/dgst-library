@@ -1,0 +1,18 @@
+{
+  "videoId": "PUT_THE_11_CHARACTER_VIDEO_ID_HERE",
+  "status": "draft",
+  "basis": "manual",
+  "basisNote": "Written by DGST from the lecture.",
+  "generatedBy": "DGST team (manual)",
+  "generatedAt": "2026-12-20",
+  "summary": "Two or three sentences on what the lecture covers.",
+  "notes": "1. Key point\n2. Key point",
+  "chapters": [ { "t": 0, "title": "Introduction" }, { "t": 300, "title": "Second topic" }, { "t": 900, "title": "Third topic" } ],
+  "quiz": [
+    { "q": "Question?", "options": ["Option A", "Option B", "Option C", "Option D"], "answer": 1, "explanation": "Why option B is right (0 = first option)." }
+  ],
+  "practical": [ { "q": "A practical problem", "hint": "Model answer or hint", "t": 600 } ],
+  "faqs": [ { "q": "Common question the lecture answers", "t": 600 } ],
+  "references": [],
+  "referencesFound": []
+}

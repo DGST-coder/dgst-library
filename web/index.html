@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DGST Smart Video & Knowledge Library</title>
+<meta name="claude:search" content="A searchable library of Delhi GST Professionals lectures. Type a topic, section number or judgment and jump to the matching lecture, with learning pages, chapters, notes, quizzes and an admin dashboard. Works like a video course catalogue with a central search bar.">
+<meta name="description" content="Search every Delhi GST Professionals (DGST) lecture by topic, section, judgment or speaker, and jump to the exact point in the video.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#home" aria-label="DGST Library home">
+      <span class="mark" id="brandMark">DGST</span>
+      <span class="brand-text"><b>DGST Library</b><small>Delhi GST Professionals</small></span>
+    </a>
+    <form class="search" id="topSearch" role="search" autocomplete="off">
+      <label class="sr" for="q">Search all DGST lectures</label>
+      <input id="q" name="q" type="search" placeholder="Search a topic, section or judgment… e.g. Section 16(2)(c)" enterkeyhint="search">
+      <button type="submit" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </button>
+    </form>
+    <nav class="nav" aria-label="Main">
+      <a href="#topics">Topics</a><a href="#speakers">Speakers</a><a href="#mine">My library</a><a href="#help">How to use</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1"><p class="loading">Loading the DGST library…</p></main>
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p>Videos play from the official <a href="https://www.youtube.com/@DelhiGSTProfessionals" rel="noopener">Delhi GST Professionals YouTube channel</a>. Nothing is downloaded or re-hosted.</p>
+    <p><a href="#help">How to use</a> · <a href="#status">Import status</a> · <a href="#admin" id="adminLink">Admin</a></p>
+  </div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/config.js"></script>
+<script src="js/taxonomy.js"></script>
+<script src="js/captions.js"></script>
+<script src="js/search.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "dgst-library-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Imports DGST YouTube videos, authorised captions and AI drafts, and builds the website data.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "seed": "node seed-from-snapshot.mjs",
+    "import": "node import-youtube.mjs",
+    "captions": "node import-captions.mjs",
+    "enrich": "node enrich.mjs",
+    "build": "node build-library.mjs",
+    "single": "node build-single-file.mjs",
+    "daily": "node import-youtube.mjs && node build-library.mjs",
+    "oauth": "node get-oauth-token.mjs",
+    "approve": "node approve.mjs",
+    "descriptions": "node update-descriptions.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0"
+  }
+}

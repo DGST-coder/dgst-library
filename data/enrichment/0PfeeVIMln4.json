@@ -1,0 +1,21 @@
+{
+  "videoId": "0PfeeVIMln4",
+  "status": "draft",
+  "basis": "description",
+  "basisNote": "Prepared only from the video's own YouTube description (no transcript imported yet). Every question below restates a sentence from that description. Legal accuracy has not been reviewed by DGST.",
+  "generatedBy": "Claude (prototype example, hand-checked against the description)",
+  "generatedAt": "2026-12-20",
+  "summary": "The description explains how Sections 73, 74 and 75(2) of the CGST Act work together when a Section 74 demand fails because fraud, wilful misstatement or suppression is not established: the liability may be re-determined as if the notice were under Section 73, but only if the notice was issued within the Section 73 time limit.",
+  "notes": "Key points stated in the video description\n\n1. Section 75(2) allows the Proper Officer to re-determine liability by treating the original Section 74 notice as a Section 73 notice. A fresh Section 73 notice is not ordinarily needed.\n2. This deemed conversion is subject to the Section 73 limitation (ordinarily two years and nine months from the relevant date, as stated in the description).\n3. If the Section 74 notice was issued after the Section 73 limitation had expired and the fraud/suppression allegation fails, the whole proceeding must be dropped.\n4. Section 75(2) cannot revive a time-barred demand.\n5. Authorities cited in the description: Section 75(2), CGST Act and CBIC Circular No. 185/17/2022-GST dated 27 December 2022.\n6. Sections 73 and 74 apply principally to periods up to FY 2023-24; Section 74A applies from FY 2024-25.",
+  "chapters": [],
+  "quiz": [
+    { "q": "Under Section 75(2), what happens when a Section 74 demand fails because fraud or suppression is not established?", "options": ["The proceeding is automatically dropped in every case", "The liability may be re-determined treating the notice as a Section 73 notice", "A fresh Section 74 notice must be issued", "The matter goes directly to the Tribunal"], "answer": 1, "explanation": "The description says Section 75(2) permits re-determination by deeming the Section 74 notice to be a Section 73 notice." },
+    { "q": "A Section 74 notice was issued after the Section 73 time limit had expired, and the fraud allegation fails. According to the description, what follows?", "options": ["Demand survives under Section 73", "Penalty alone survives", "The entire proceeding must be dropped", "The officer can issue a fresh Section 73 notice"], "answer": 2, "explanation": "The description states that in this situation the entire proceeding must be dropped, because Section 75(2) cannot revive a time-barred demand." },
+    { "q": "Which CBIC circular does the description cite in support?", "options": ["A State GST notification", "Circular No. 185/17/2022-GST dated 27 December 2022", "A GST Council press release", "No circular is cited"], "answer": 1, "explanation": "The description cites CBIC Circular No. 185/17/2022-GST dated 27 December 2022." },
+    { "q": "From which financial year does the description say Section 74A applies?", "options": ["FY 2022-23", "FY 2023-24", "FY 2024-25 onwards", "FY 2025-26 onwards"], "answer": 2, "explanation": "The description notes that Sections 73 and 74 apply principally up to FY 2023-24 and Section 74A from FY 2024-25." }
+  ],
+  "practical": [
+    { "q": "You receive a Section 74 SCN for FY 2019-20. Before replying on merits, what date check does this video suggest you make first?", "hint": "Compare the SCN date with the Section 73 limitation for that year; if it is beyond that limit, the demand cannot survive once the fraud allegation fails." }
+  ],
+  "legalUpdate": null
+}

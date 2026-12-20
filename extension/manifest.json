@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "DGST Library on YouTube",
+  "version": "1.0.0",
+  "description": "Adds a 'Search DGST Library' button on DGST Professionals Group videos and opens the learning page for the video you are watching.",
+  "content_scripts": [{ "matches": ["https://www.youtube.com/*"], "js": ["content.js"], "run_at": "document_idle" }],
+  "action": { "default_popup": "popup.html", "default_title": "Search the DGST Library" }
+}

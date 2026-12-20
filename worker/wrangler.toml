@@ -1,0 +1,19 @@
+name = "dgst-library-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+SITE_URL = "https://YOUR-SITE-ADDRESS"        # where the library is hosted (no trailing slash)
+SITE_ORIGIN = "https://YOUR-SITE-ADDRESS"
+DGST_MODEL = "claude-opus-5-5"
+DAILY_ASK_LIMIT = "300"                        # caps AI spend per day
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dgst-library"
+database_id = "PASTE-ID-FROM-wrangler-d1-create"
+
+# Secrets (never put them in this file):
+#   npx wrangler secret put ANTHROPIC_API_KEY
+#   npx wrangler secret put ADMIN_KEY

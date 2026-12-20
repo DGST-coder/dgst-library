@@ -1,0 +1,54 @@
+# Runs every day at 06:00 India time (00:30 UTC): imports new DGST videos, captions and AI drafts,
+# rebuilds the library and publishes the website on GitHub Pages.
+# Nothing here writes to YouTube. Description updates are run by hand (pipeline/update-descriptions.mjs).
+name: Update DGST Library
+on:
+  schedule: [{ cron: '30 0 * * *' }]
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ['web/**', 'data/**', 'pipeline/**', 'snapshot/**']
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: library, cancel-in-progress: false }
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      YT_API_KEY: ${{ secrets.YT_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      DGST_MODEL: ${{ vars.DGST_MODEL }}
+      ENABLE_PAID_AI: ${{ vars.ENABLE_PAID_AI }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm install --omit=dev
+        working-directory: pipeline
+      - name: Import new videos (YouTube Data API key)
+        if: env.YT_API_KEY != ''
+        run: node import-youtube.mjs
+        working-directory: pipeline
+      - name: Import captions (OAuth of the channel owner; about 30 videos a day within the free quota)
+        if: env.YT_REFRESH_TOKEN != ''
+        run: node import-captions.mjs --limit 30
+        working-directory: pipeline
+      - name: AI drafts (PAID, off by default - runs only if repository variable ENABLE_PAID_AI is 'true')
+        if: vars.ENABLE_PAID_AI == 'true' && env.ANTHROPIC_API_KEY != ''
+        run: node enrich.mjs --limit 10
+        working-directory: pipeline
+      - run: node build-library.mjs
+        working-directory: pipeline
+      - name: Save imported data
+        run: |
+          git config user.name "dgst-library-bot"
+          git config user.email "dgst-library-bot@users.noreply.github.com"
+          git add data web/data
+          git diff --cached --quiet || git commit -m "Daily library update"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: web }
+      - uses: actions/deploy-pages@v4
