@@ -8,7 +8,7 @@ window.DGST_CONFIG = Object.assign({
   // pinned comments and share links). Example: 'https://library.dgstprofessionalsgroup.com'
   siteUrl: 'https://dgst-coder.github.io/dgst-library/',
   channelUrl: 'https://www.youtube.com/@DelhiGSTProfessionals',
-  // Official DGST logo file placed in web/assets/ (leave empty to use the text mark)
+  // Official DGST logo file placed in web/assets/ (leave empty to use assets/dgst-mark.svg)
   logo: '',
   // true = official YouTube embedded player inside the learning page
   embed: true,

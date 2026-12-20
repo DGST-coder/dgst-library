@@ -67,7 +67,7 @@
       if (segs && v && !v.segmentCount) { v.segs = segs; v.segmentCount = segs.length; v.localTranscript = true; ENG.addSegments(id, segs); }
     }
     ENG.finish();
-    if (C.logo) $('#brandMark').innerHTML = '<img alt="DGST logo" src="' + esc(C.logo) + '">';
+    if (C.logo) { const lg = document.querySelector('.brand .logo'); if (lg) lg.src = C.logo; }
   }
   const visibleEnr = id => { const e = ENR[id]; if (!e) return null; if (e.status === 'approved' || (C.showDrafts && e.status === 'draft')) return e; return null; };
 
