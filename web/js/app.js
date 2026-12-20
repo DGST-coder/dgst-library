@@ -115,7 +115,7 @@
     for (const v of LIB.videos) for (const c of v.categories) m[c.id] = (m[c.id] || 0) + 1;
     return m;
   }
-  const FEAT = [['', 'All'], ['itc', 'ITC'], ['judgments', 'Judgments'], ['notices', 'Notices'], ['ibc', 'IBC'], ['rcm', 'RCM'], ['moot', 'MOOT']];
+  const FEAT = [['', 'All'], ['itc', 'ITC'], ['judgments', 'Judgments'], ['notices', 'Notices'], ['ibc', 'IBC'], ['rcm', 'RCM'], ['moot', 'MOOT'], ['labour', 'Labour Codes'], ['workscontract', 'Works Contract'], ['events', 'DGST Events']];
   function fcard(v) {
     const top = (S.ctxCat && v.categories.find(c => c.id === S.ctxCat)) || v.categories.find(c => c.coverage === 'main') || v.categories[0];
     const sp = v.speakers.length ? ' · ' + v.speakers.map(x => esc(spkName(x.id))).join(', ') : '';
@@ -163,7 +163,7 @@
           </div>
           ${art}
         </div>
-        <nav class="hnav" aria-label="Library sections"><a href="#topics">Subjects</a><a href="#lectures">Lectures</a><a href="#topic-moot">Moot Tribunals</a><a href="#speakers">Speakers</a><a href="#mine">My library</a><a href="#help">How to use</a></nav>
+        <nav class="hnav" aria-label="Library sections"><a href="#topics">Subjects</a><a href="#lectures">Lectures</a><a href="#topic-moot">Moot Tribunals</a><a href="#topic-labour">Labour Codes</a><a href="#topic-workscontract">Works Contract</a><a href="#topic-events">DGST Events</a><a href="#speakers">Speakers</a><a href="#mine">My library</a><a href="#help">How to use</a></nav>
       </section>
       <section class="featured">
         <div class="fhead"><div><p class="eyebrow">Keep learning</p><h2>Featured lectures</h2><p class="note">The latest sessions from the DGST archive.</p></div><a class="fopen" href="#lectures">Open full library</a></div>
