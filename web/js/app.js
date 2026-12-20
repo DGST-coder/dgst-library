@@ -303,7 +303,7 @@
     const c = T.categoryById(id); if (!c) return viewTopics();
     S.ctxCat = id;
     const vids = LIB.videos.filter(v => v.categories.some(k => k.id === id));
-    listView(c.label, vids.length + ' video' + (vids.length === 1 ? '' : 's') + '. “Main topic” means the subject appears in the title (or dominates the transcript); “also discussed” means it is only mentioned.', vids, v => v.categories.some(k => k.id === id && k.coverage === 'main'));
+    listView(c.label, vids.length + ' video' + (vids.length === 1 ? '' : 's') + '. “Main topic” means the subject is named in the video’s title; “also discussed” means it is not in the title but the description discusses it more than once. A single passing mention is not enough to list a video here, but search still finds it.', vids, v => v.categories.some(k => k.id === id && k.coverage === 'main'));
   }
   function viewSpeakers() {
     setNav('#speakers');
