@@ -238,3 +238,67 @@ h1,h2{letter-spacing:-.02em}
 .foot a{color:#fff}
 @media (prefers-reduced-motion:reduce){.feature{transform:none}.cat:hover{transform:none}}
 @media (max-width:520px){.mini{display:none}.hero .chip:nth-child(n+6){display:none}.top{position:static}}
+
+/* ===== Lecture page, results and mobile (v3) ===== */
+.learn{grid-template-columns:minmax(0,1.65fr) minmax(320px,1fr);grid-template-areas:"main panel" "more panel";gap:20px 28px;padding-top:24px}
+.lmain{grid-area:main}.panel{grid-area:panel}.lmore{grid-area:more}
+.player{border-radius:16px;box-shadow:0 18px 40px rgba(12,42,91,.22)}
+.learn h1{font-size:clamp(22px,2.6vw,30px);line-height:1.2;margin:18px 0 10px}
+.lmeta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.lmeta span{font-size:13px;font-weight:700;color:var(--brand2);background:var(--soft);padding:4px 10px;border-radius:999px}
+.actions .btn.alt{border-color:var(--line);border-width:1px;background:var(--card);border-radius:999px;padding-inline:14px}
+.actions .btn.alt:hover{border-color:var(--brand2);color:var(--brand2)}
+.desc{border:0;background:var(--soft);border-radius:14px;padding:14px 16px}
+.desc summary{color:var(--brand2)}
+.panel{border:0;border-radius:18px;box-shadow:0 10px 34px rgba(12,42,91,.14);background:var(--card)}
+.tabs{gap:6px;padding:10px;background:var(--brand);border:0;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{border:0;border-radius:999px;color:#d4def2;padding:8px 14px;min-height:38px}
+.tabs button[aria-selected=true]{background:var(--gold);color:var(--gold-ink)}
+.tabbody{padding:16px 18px}
+.tabbody .btn:not(.alt){background:var(--brand);border-color:var(--brand);color:#fff;border-radius:10px}
+.box{border:0;border-radius:12px}
+.box.draft{border:1px dashed var(--warn)}
+@media (max-width:960px){.learn{grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "panel" "more"}.panel{position:static;max-height:none}}
+
+.rhead h1{font-size:clamp(22px,3vw,30px)}
+.result{padding:18px;margin:12px 0;border:1px solid var(--line);border-radius:16px;background:var(--card);grid-template-columns:260px minmax(0,1fr)}
+.result:hover{border-color:var(--brand2)}
+.extract{background:var(--soft);border-left:3px solid var(--gold);border-radius:8px}
+.facets{margin:12px 0}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+@media (max-width:700px){
+  .top-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;min-height:0;padding-block:10px}
+  .mark{width:40px;height:40px}
+  .search{min-height:44px}.search input{font-size:16px;padding:8px 2px}.search button{width:38px;height:38px}
+  .nav{grid-column:1/-1;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:6px;scrollbar-width:none}
+  .nav a{flex:none;background:rgba(255,255,255,.1);border-radius:999px;padding:6px 14px;font-size:14px}
+  .facets{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}
+  .facets .chip{flex:none}
+  .result{grid-template-columns:120px minmax(0,1fr);gap:12px;padding:12px}
+  .result .thumb{max-width:none}
+  .result h3{font-size:15.5px;line-height:1.3}
+  .result .actions,.result .related,.result .extract{grid-column:1/-1}
+  .result>div{display:contents}
+  .result h3,.result .meta{grid-column:2}
+  .result .meta+div{grid-column:1/-1}
+  .result .actions .btn{flex:1 1 auto;justify-content:center}
+  .vgrid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .vgrid .vcard{display:grid;grid-template-columns:132px minmax(0,1fr);grid-template-rows:auto auto 1fr;gap:2px 12px;align-items:start}
+  .vgrid .vcard .thumb{grid-row:1/4;border-radius:10px}
+  .vgrid .vcard h3{font-size:14.5px;-webkit-line-clamp:3}
+  .vgrid .vcard .dur{font-size:11px}
+  .vgrid .vcard .badge{font-size:10px;padding:1px 6px}
+  .learn{padding-top:12px;margin-inline:-16px}
+  .lmain,.lmore{padding-inline:16px}
+  .player{border-radius:0;box-shadow:none}
+  .panel{border-radius:0;box-shadow:none;border-block:1px solid var(--line)}
+  .sechead h2,h2{font-size:21px}
+}
+/* keep "(c)" in section numbers as typed: switch off Manrope's © substitution */
+body,input,button,textarea,select{font-variant-ligatures:none;font-feature-settings:"calt" 0,"liga" 0}
+.btn{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.y{background:var(--gold);border-color:var(--gold);color:var(--gold-ink)}
+.btn.alt{background:var(--card);color:var(--ink)}
+@media (max-width:700px){.result .related{display:none}}

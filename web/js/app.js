@@ -203,7 +203,7 @@
       </div>
       <p class="note">Searched for: ${understood.map(u => '<span class="tag">' + esc(u) + '</span>').join('') || '—'}
       ${res.parsed.fixes.length ? '<br><span class="fix">Spelling corrected: ' + res.parsed.fixes.map(([a, b]) => esc(a) + ' → <b>' + esc(b) + '</b>').join(', ') + '</span>' : ''}</p>
-      ${facets.length ? '<div class="tries" style="margin:10px 0">' + '<button class="chip ' + (S.cat ? '' : 'on') + '" data-cat="">All subjects</button>' + facets.map(([id, n]) => '<button class="chip ' + (S.cat === id ? 'on' : '') + '" data-cat="' + id + '">' + esc(catLabel(id)) + ' <small>' + n + '</small></button>').join('') + '</div>' : ''}
+      ${facets.length ? '<div class="tries facets">' + '<button class="chip ' + (S.cat ? '' : 'on') + '" data-cat="">All subjects</button>' + facets.map(([id, n]) => '<button class="chip ' + (S.cat === id ? 'on' : '') + '" data-cat="' + id + '">' + esc(catLabel(id)) + ' <small>' + n + '</small></button>').join('') + '</div>' : ''}
       ${rows.length ? rows.slice(0, 60).map(r => resultRow(r, words)).join('') : noResults()}
       ${rows.length > 60 ? '<p class="note">Showing the first 60. Narrow the search or pick a subject above.</p>' : ''}
       ${LIB.videos.some(v => v.segmentCount) ? '' : '<p class="note" style="margin-top:20px">Exact timestamps appear for lectures whose authorised transcript has been imported. Until then, results come from the title, description, playlist, subject and speaker. See <a href="#status">import status</a>.</p>'}
@@ -227,7 +227,7 @@
       <a href="${pageHash(v.id, seg ? seg.t : 0)}" tabindex="-1" aria-hidden="true">${thumb(v, seg ? seg.t : null)}</a>
       <div>
         <h3><a href="${pageHash(v.id, seg ? seg.t : 0)}">${esc(v.title)}</a></h3>
-        <div class="meta">${esc(TYPE_LABEL[v.type])} · ${fmtDate(v.publishDate)} · ${speakersLine(v)}</div>
+        <div class="meta">${esc(TYPE_LABEL[v.type])} · ${fmtDate(v.publishDate)}${v.speakers.length ? ' · ' + speakersLine(v) : ''}</div>
         <div><span class="tag ${r.coverage.kind === 'main' ? 'main' : ''}">${esc(r.coverage.label)}</span>${mainTopics.map(c => '<a class="tag" href="#topic-' + c.id + '">' + esc(catLabel(c.id)) + '</a>').join('')}</div>
         ${extract}
         <div class="actions">
@@ -295,17 +295,19 @@
     const u = user();
     main.innerHTML = `
       <div class="learn">
-        <div>
+        <div class="lmain">
           <div class="player" id="playerBox">${C.embed ? '<div id="ytp"></div>' : '<div class="out"><p>Plays on YouTube' + (t ? ' from ' + fmtT(t) : '') + '</p><a class="btn" href="' + ytUrl(v.id, t) + '" target="_blank" rel="noopener">▶ Open on YouTube</a><p class="note" style="color:#cbd3db">The embedded player works once the site is hosted on its own address.</p></div>'}</div>
           <h1>${esc(v.title)}</h1>
-          <div class="meta">${esc(TYPE_LABEL[v.type])} · ${fmtDate(v.publishDate)} · ${fmtT(v.seconds)} · ${speakersLine(v)}${v.speakers.length ? ' <span class="note">(from ' + esc(v.speakers[0].source) + ')</span>' : ''}</div>
+          <div class="lmeta"><span>${esc(TYPE_LABEL[v.type])}</span><span>${fmtDate(v.publishDate)}</span><span>${fmtT(v.seconds)}</span>${v.speakers.length ? '<span>' + speakersLine(v) + '</span>' : ''}</div>
           <div style="margin:8px 0">${catTags(v, 8)}</div>
           <div class="actions">
             <button class="btn alt sm" id="bm">${u.bookmarks[v.id] ? '★ Bookmarked' : '☆ Bookmark'}</button>
             <button class="btn alt sm" id="share">Copy learning link</button>
             <a class="btn alt sm" href="${ytUrl(v.id)}" target="_blank" rel="noopener">Open on YouTube</a>
           </div>
-          <details open><summary>Description (from YouTube)</summary><p style="white-space:pre-wrap;margin-top:8px">${esc(v.description) || '<span class="note">No description on YouTube.</span>'}</p>${v.descriptionTruncated ? '<p class="note">Shortened in this prototype. The full text is on <a href="' + ytUrl(v.id) + '" target="_blank" rel="noopener">YouTube</a>.</p>' : ''}</details>
+        </div>
+        <div class="lmore">
+          <details class="desc" open><summary>Description (from YouTube)</summary><p style="white-space:pre-wrap;margin-top:8px">${esc(v.description) || '<span class="note">No description on YouTube.</span>'}</p>${v.descriptionTruncated ? '<p class="note">Shortened in this prototype. The full text is on <a href="' + ytUrl(v.id) + '" target="_blank" rel="noopener">YouTube</a>.</p>' : ''}</details>
           <h2>Related DGST videos</h2>
           <div class="vgrid">${ENG.related(v, 6).map(vcard).join('')}</div>
         </div>
