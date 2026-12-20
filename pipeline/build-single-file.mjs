@@ -15,10 +15,10 @@ const transcripts = {};
 for (const v of library.videos) if (v.segmentCount) transcripts[v.id] = JSON.parse(web('data/transcripts/' + v.id + '.json'));
 const safe = s => s.replace(/<\/script/gi, '<\\/script');
 let html = web('index.html');
-html = html.replace('<link rel="stylesheet" href="css/app.css">', () => '<style>\n' + web('css/app.css') + '\n</style>');
+html = html.replace(/<link rel="stylesheet" href="css\/app.css(\?v=\d+)?">/, () => '<style>\n' + web('css/app.css') + '\n</style>');
 const cfg = preview ? 'window.DGST_CONFIG={embed:false,thumbnails:false,showDrafts:true};\n' : '';
 const data = 'window.DGST_DATA=' + safe(JSON.stringify({ library, enrichment, transcripts })) + ';\n';
-html = html.replace(/<script src="js\/config.js"><\/script>[\s\S]*?<script src="js\/app.js"><\/script>/, () =>
+html = html.replace(/<script src="js\/config.js(\?v=\d+)?"><\/script>[\s\S]*?<script src="js\/app.js(\?v=\d+)?"><\/script>/, () =>
   ['<script>\n' + cfg + data + safe(web('js/config.js')) + '\n</script>',
    ...['taxonomy.js', 'captions.js', 'search.js', 'app.js'].map(f => '<script>\n' + safe(web('js/' + f)) + '\n</script>')].join('\n'));
 fs.mkdirSync(path.dirname(out), { recursive: true });
