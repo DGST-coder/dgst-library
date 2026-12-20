@@ -74,12 +74,26 @@ function findCases(src) {
  * "reference" when it only appears in the description / a few transcript lines.
  */
 export function classifyVideo({ title, description, playlists = [], transcriptText = '' }) {
-  const tTitle = T.tag(title);
-  const tDesc = T.tag(description + ' ' + playlists.join(' '));
-  const tAll = tTitle + ' ' + tDesc + ' ' + T.tag(transcriptText);
+  // Hashtags (#gstlitigation, #dgst …) are channel boilerplate, not the topic.
+  // They are ignored, except in a title made only of hashtags.
+  const noTags = x => String(x || '').replace(/#[\p{L}\p{N}_]+/gu, ' ');
+  const titleWords = noTags(title).split(/\s+/).filter(w => w.length > 2 && !/^dgst$/i.test(w));
+  // A very short description (under 30 words, e.g. "DGST Series … - GST Registration by …")
+  // usually just names the topic that a generic title leaves out, so it counts like the title.
+  const shortDesc = noTags(description).split(/\s+/).filter(Boolean).length < 30 ? noTags(description) : '';
+  const tTitle = T.tag((titleWords.length >= 2 ? noTags(title) : String(title || '').replace(/#/g, ' ')) + ' ' + shortDesc);
+  const tDesc = T.tag(noTags(description));
+  const tTr = T.tag(transcriptText);
+  const tAll = tTitle + ' ' + tDesc + ' ' + T.tag(playlists.join(' ')) + ' ' + tTr;
 
+  // A subject is listed only when the video is really about it:
+  //  - "main": the subject is named in the title;
+  //  - "reference": not in the title, but the description names it at least twice,
+  //    or the transcript at least three times. A single passing mention, or a match only
+  //    in a playlist name, is not enough (the video is still found by search).
   const catsTitle = new Map(T.categoriesFor(tTitle).map(h => [h.id, h.rule]));
-  const catsAll = T.categoriesFor(tAll);
+  const catsAll = T.categoriesFor(tAll).filter(h => catsTitle.has(h.id) ||
+    T.categoryCount(h.id, tDesc) >= ((T.categoryById(h.id) || {}).minDesc || 2) || T.categoryCount(h.id, tTr) >= 3);
 
   // Speakers: names in the title take priority; otherwise names in the description.
   let spk = T.speakersFor(tTitle).map(h => ({ ...h, source: 'title' }));

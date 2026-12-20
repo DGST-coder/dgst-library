@@ -68,7 +68,7 @@
     { id: 'arrest', label: 'Arrest and Bail', rx: ['§arrest', 'section 69\\b', 'section 132\\b'] },
     { id: 'appeals', label: 'Appeals', rx: ['§appeal', 'section 107\\b', 'condonation'] },
     { id: 'gstat', label: 'GST Appellate Tribunal', rx: ['§gstat', 'section 112\\b'] },
-    { id: 'litigation', label: 'Litigation and Drafting', rx: ['litigation', 'drafting', 'draft an appeal', 'jurisdiction', 'natural justice', 'litigation strategy', 'writ'] },
+    { id: 'litigation', label: 'Litigation and Drafting', rx: ['litigation', 'drafting', 'draft an appeal', 'jurisdiction', 'natural justice', 'litigation strategy', '\\bwrits?\\b'] },
     { id: 'penalty', label: 'Interest and Penalty', rx: ['§penalty', 'interest (on|under|liability|u/s)', 'section 50\\b', 'section 122\\b', 'section 125\\b', 'late fee'] },
     { id: 'judgments', label: 'Judicial Pronouncements', rx: ['§judgment', '\\bhc\\b', ' v\\. ', ' vs\\.? '] },
     { id: 'constitutional', label: 'Constitutional Law', rx: ['constitution', 'constitutional', 'article \\d+', 'delegated legislation', 'rules? (cannot )?override'] },
@@ -76,23 +76,23 @@
     { id: 'incometax', label: 'Income Tax', rx: ['§it', 'house property', 'digital assets', 'residential status', 'rental income'] },
     { id: 'customs', label: 'Customs', rx: ['§customs', 'bill of entry', 'section 230'] },
     { id: 'intlvat', label: 'International VAT', rx: ['§vat'] },
+    { id: 'labour', label: 'Labour Codes', rx: ['labour code', 'labour laws?', 'code on wages', 'social security code', 'industrial relations'] },
+    { id: 'workscontract', label: 'Works Contract', rx: ['works? contract'] },
+    { id: 'supply', label: 'Supply and Levy', rx: ['composite and mixed supply', 'scope of supply', 'section 7\\b', 'section 9\\b', 'job work'] },
+    { id: 'events', label: 'DGST Events and Conferences', rx: ['mega conference', 'mega gst conference', 'th session', 'opening remarks', 'tribute', 'flood relief', 'appreciation by'] },
     { id: 'ai', label: 'Artificial Intelligence', rx: ['§ai'] },
     { id: 'profdev', label: 'Professional Development', rx: ['professional success', 'career', 'techniques of learning', 'ways to read law', 'learning the law', 'younger minds', 'role of a teacher', 'wisdom from', 'knowledge can do wonders', 'read law'] },
-    { id: 'moot', label: 'Moot Tribunal', rx: ['§moot'] },
+    { id: 'moot', label: 'Moot Tribunal', rx: ['§moot'], minDesc: 1 },
     { id: 'svsir', label: "SV Sir's Sessions", rx: [] } // assigned from detected speaker, not from text
   ];
 
   // Topics noticed in the channel that are NOT in the approved list.
   // Shown in the admin dashboard as "suggested - awaiting approval".
   const SUGGESTED_CATEGORIES = [
-    { id: 'labour', label: 'Labour Codes', rx: ['labour code', 'labour laws?', 'code on wages', 'social security code', 'industrial relations'] },
-    { id: 'workscontract', label: 'Works Contract', rx: ['works? contract'] },
-    { id: 'events', label: 'DGST Events and Conferences', rx: ['mega conference', 'mega gst conference', 'th session', 'opening remarks', 'tribute', 'flood relief', 'appreciation by'] },
     { id: 'creditnotes', label: 'Credit Notes', rx: ['credit notes?\\b'] },
     { id: 'msme', label: 'MSME', rx: ['\\bmsme\\b'] },
     { id: 'classification', label: 'Classification', rx: ['classification'] },
     { id: 'composition', label: 'Composition Scheme', rx: ['composition scheme'] },
-    { id: 'supply', label: 'Supply and Levy', rx: ['composite and mixed supply', 'scope of supply', 'section 7\\b', 'section 9\\b', 'job work'] },
     { id: 'council', label: 'GST Council Updates', rx: ['gst council', 'gstcouncil'] }
   ];
 
@@ -202,6 +202,8 @@
     CONCEPTS, CATEGORIES, SUGGESTED_CATEGORIES, SPEAKERS, STOPWORDS,
     normalise, conceptsIn, tag, tokenize,
     categoriesFor: tagged => matchList(CAT_C, tagged),
+    // how many times a subject's rules match in a text (used to tell a real discussion from a passing mention)
+    categoryCount: (id, tagged) => { const c = CAT_C.find(x => x.id === id); if (!c) return 0; let n = 0; for (const re of c.re) n += (tagged.match(new RegExp(re.source, 'gi')) || []).length; return n; },
     suggestedFor: tagged => matchList(SUG_C, tagged),
     speakersFor: tagged => matchList(SPK_C, tagged),
     categoryById: id => CATEGORIES.find(c => c.id === id) || SUGGESTED_CATEGORIES.find(c => c.id === id),

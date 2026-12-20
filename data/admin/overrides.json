@@ -1,0 +1,84 @@
+{
+  "_note": "Manual subject corrections after a video-by-video review on 20 Dec 2026. addCategories / removeCategories use subject ids from web/js/taxonomy.js.",
+  "O5EOHY5XWEc": {
+    "removeCategories": [
+      "audit",
+      "assessment",
+      "ewaybill"
+    ]
+  },
+  "Xy7TUVj2EGU": {
+    "removeCategories": [
+      "litigation"
+    ],
+    "addCategories": [
+      "pos"
+    ]
+  },
+  "uPgJ2n9TsuM": {
+    "addCategories": [
+      "itc"
+    ]
+  },
+  "DqW7sxXwIU0": {
+    "addCategories": [
+      "itc"
+    ]
+  },
+  "fTa24s0UJRE": {
+    "removeCategories": [
+      "exim"
+    ]
+  },
+  "uVWrtkDDrpc": {
+    "removeCategories": [
+      "exim"
+    ]
+  },
+  "KPPg-PUVu04": {
+    "removeCategories": [
+      "events"
+    ]
+  },
+  "OzUr1LPGNEw": {
+    "removeCategories": [
+      "litigation"
+    ]
+  },
+  "IMaANjUPDso": {
+    "removeCategories": [
+      "litigation"
+    ]
+  },
+  "l_9mPeGBrKI": {
+    "removeCategories": [
+      "litigation"
+    ]
+  },
+  "R21EDt8F-Ug": {
+    "removeCategories": [
+      "constitutional"
+    ]
+  },
+  "6Gx-KrqIk8s": {
+    "addCategories": [
+      "itc",
+      "judgments"
+    ]
+  },
+  "5iVuS3kkpzw": {
+    "removeCategories": [
+      "litigation"
+    ]
+  },
+  "p7A8gjniBr0": {
+    "removeCategories": [
+      "litigation"
+    ]
+  },
+  "dVfuR32azic": {
+    "removeCategories": [
+      "rcm"
+    ]
+  }
+}
