@@ -115,57 +115,99 @@
     for (const v of LIB.videos) for (const c of v.categories) m[c.id] = (m[c.id] || 0) + 1;
     return m;
   }
+  const FEAT = [['', 'All'], ['itc', 'ITC'], ['judgments', 'Judgments'], ['notices', 'Notices'], ['ibc', 'IBC'], ['rcm', 'RCM'], ['moot', 'MOOT']];
+  function fcard(v) {
+    const top = v.categories.find(c => c.coverage === 'main') || v.categories[0];
+    const sp = v.speakers.length ? ' · ' + v.speakers.map(x => esc(spkName(x.id))).join(', ') : '';
+    const saved = !!user().bookmarks[v.id];
+    return '<article class="fcard"><a class="fthumb" href="' + pageHash(v.id) + '" tabindex="-1" aria-hidden="true">' + thumb(v) + '</a><div class="fbody">' +
+      '<span class="kicker">' + esc(top ? catLabel(top.id) : TYPE_LABEL[v.type]) + '</span>' +
+      '<h3><a href="' + pageHash(v.id) + '">' + esc(v.title) + '</a></h3><div class="meta">' + fmtDate(v.publishDate) + sp + '</div></div>' +
+      '<div class="ffoot"><a class="fwatch" href="' + pageHash(v.id) + '">▶ Watch &amp; notes</a><button class="fsave' + (saved ? ' on' : '') + '" data-save="' + esc(v.id) + '">' + (saved ? '✓ Saved' : '+ Save') + '</button></div></article>';
+  }
+  function bindSave(root) {
+    root.querySelectorAll('[data-save]').forEach(b => b.addEventListener('click', () => {
+      const u = user(), id = b.dataset.save;
+      if (u.bookmarks[id]) delete u.bookmarks[id]; else u.bookmarks[id] = new Date().toISOString();
+      saveUser(u); b.classList.toggle('on', !!u.bookmarks[id]); b.textContent = u.bookmarks[id] ? '✓ Saved' : '+ Save';
+      toast(u.bookmarks[id] ? 'Saved to My library' : 'Removed from My library');
+    }));
+  }
+  function byLatest(list) { return [...list].sort((a, b) => b.publishDate.localeCompare(a.publishDate)); }
+  function featList(cat) { return byLatest(LIB.videos.filter(v => v.type !== 'short' && (!cat || v.categories.some(c => c.id === cat)))); }
   function viewHome() {
     setNav('');
     const vids = LIB.videos;
     const counts = catCounts();
-    const latest = [...vids].filter(v => v.type !== 'short').sort((a, b) => b.publishDate.localeCompare(a.publishDate)).slice(0, 8);
-    const judg = [...vids].filter(v => v.categories.some(c => c.id === 'judgments' && c.coverage === 'main')).sort((a, b) => b.publishDate.localeCompare(a.publishDate)).slice(0, 6);
     const spk = {}; for (const v of vids) for (const s of v.speakers) spk[s.id] = (spk[s.id] || 0) + 1;
     const topSpk = Object.entries(spk).sort((a, b) => b[1] - a[1]).slice(0, 8);
-    const log = store.get('log', { searches: [] });
-    const pop = {}; for (const s of log.searches) if (s.n) pop[s.q.toLowerCase()] = (pop[s.q.toLowerCase()] || 0) + 1;
-    const popular = Object.entries(pop).sort((a, b) => b[1] - a[1]).slice(0, 8).map(x => x[0]);
-    const hours = Math.round(vids.reduce((a, v) => a + v.seconds, 0) / 3600);
-    const trCount = vids.filter(v => v.segmentCount).length;
-    const feat = latest[0], side = latest.slice(1, 3);
-    const nSpk = Object.keys(spk).length;
     const ranked = T.CATEGORIES.filter(c => counts[c.id]).sort((x, y) => counts[y.id] - counts[x.id]);
-    const maxC = ranked.length ? counts[ranked[0].id] : 1;
+    const hours = Math.round(vids.reduce((a, v) => a + v.seconds, 0) / 3600);
     const initials = n => esc(n.replace(/\(.*?\)|Adv\.|CA|CS|Dr\.|Sh\.|Shri/g, '').trim().split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase());
-    const pic = C.thumbnails && feat
-      ? '<div class="showcase"><a class="feature" href="' + pageHash(feat.id) + '"><div class="fimg"><img alt="" src="https://i.ytimg.com/vi/' + esc(feat.id) + '/hqdefault.jpg"><span class="play" aria-hidden="true"></span></div><div class="fcap"><small>Latest lecture · ' + fmtDate(feat.publishDate) + '</small><b>' + esc(feat.title) + '</b></div></a>' +
-        '<div class="mini">' + side.map(v => '<a href="' + pageHash(v.id) + '"><img alt="" src="https://i.ytimg.com/vi/' + esc(v.id) + '/mqdefault.jpg"><span>' + esc(v.title) + '</span></a>').join('') + '</div></div>'
-      : '<div class="showcase plain"><div class="bigfig"><b>' + vids.length + '</b><span>DGST lectures, live sessions and Shorts, searchable by topic, section, judgment and speaker</span></div></div>';
+    const art = C.heroImage
+      ? '<div class="hart photo"><img alt="" src="' + esc(C.heroImage) + '"></div>'
+      : '<div class="hart"><div class="arches" aria-hidden="true"><i></i><i></i><i></i></div><img class="seal" alt="DGST Professionals Group" src="' + esc(C.logo || 'assets/dgst-mark.svg') + '"><p>' + vids.length + ' lectures · ' + hours + ' hours · ' + ranked.length + ' subjects</p></div>';
     main.innerHTML = `
-      <section class="hero">
-        <div class="hero-in">
-          <div class="hero-text">
-            <p class="over">Delhi GST Professionals · Knowledge Library</p>
-            <h1>Every DGST lecture, searchable to the minute</h1>
-            <p class="lead">Type a topic, section, judgment or speaker, in English, Hindi or Hinglish. Open the lecture with notes, quiz and chapters.</p>
-            <form class="bigsearch" id="heroSearch" role="search"><label class="sr" for="hq">Search</label><input id="hq" type="search" placeholder="Section 74 limitation, RCM, अपील, SV Sir ITC" enterkeyhint="search"><button>Search</button></form>
-            <div class="tries">${TRIES.slice(0, 8).map(t => '<button class="chip" data-q="' + esc(t) + '">' + esc(t) + '</button>').join('')}</div>
+      <section class="hbox">
+        <div class="hgrid">
+          <div class="htext">
+            <h1><span>DGST</span><span class="gold">Knowledge Library</span></h1>
+            <p class="tagline">Empowering professionals. Enriching knowledge. Inspiring dreams.</p>
+            <hr>
+            <p class="mission">A dream to empower young professionals to master the law, excel in litigation and live life on their own terms.</p>
+            <p class="mission">At DGST, we believe in dreaming big and turning those dreams into reality through knowledge, mentorship and collective growth.</p>
+            <p class="mission">Come, be a part of the DGST family. Discover your potential, pursue your passion for learning and create your own space in the professional world.</p>
+            <p class="tagline">Learn. Evolve. Excel. Together with DGST.</p>
+            <form class="hsearch" id="heroSearch" role="search"><label class="sr" for="hq">Search lectures</label><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input id="hq" type="search" placeholder="Search lectures: Section 74, RCM, अपील, SV Sir ITC" enterkeyhint="search"><button>Search</button></form>
+            <div class="explore"><span>Explore:</span><button data-q="ITC">ITC</button><button data-q="Section 16">Section 16</button><button data-q="IBC GST">IBC &amp; GST</button><button data-q="RCM">RCM</button><a href="#topic-moot">MOOT</a><a href="#lectures">Full library</a></div>
           </div>
-          ${pic}
+          ${art}
         </div>
+        <nav class="hnav" aria-label="Library sections"><a href="#topics">Subjects</a><a href="#lectures">Lectures</a><a href="#topic-moot">Moot Tribunals</a><a href="#speakers">Speakers</a><a href="#mine">My library</a><a href="#help">How to use</a></nav>
       </section>
-      <section class="figs">
-        <div><b>${vids.length}</b><span>lectures, live sessions and Shorts</span></div>
-        <div><b>${hours}</b><span>hours of teaching</span></div>
-        <div><b>${ranked.length}</b><span>GST subjects</span></div>
-        <div><b>${nSpk}</b><span>speakers named</span></div>
+      <section class="featured">
+        <div class="fhead"><div><p class="eyebrow">Keep learning</p><h2>Featured lectures</h2><p class="note">The latest sessions from the DGST archive.</p></div><a class="fopen" href="#lectures">Open full library</a></div>
+        <div class="fchips" id="fchips">${FEAT.map(([id, l]) => '<button data-f="' + id + '"' + (id === '' ? ' class="on"' : '') + '>' + l + '</button>').join('')}</div>
+        <div class="fgrid" id="fgrid"></div>
+        <div class="fmore"><a class="fall" id="fall" href="#lectures"></a></div>
       </section>
-      <div class="sechead"><h2>Browse by subject</h2><a href="#topics">All ${T.CATEGORIES.length} subjects</a></div>
-      <div class="cats">${ranked.slice(0, 12).map(c => '<a class="cat" href="#topic-' + c.id + '"><span>' + esc(c.label) + '</span><em>' + counts[c.id] + ' videos</em><i style="width:' + Math.max(6, Math.round(counts[c.id] / maxC * 100)) + '%"></i></a>').join('')}</div>
-      <div class="sechead"><h2>Latest lectures</h2></div>
-      <div class="vgrid">${latest.map(vcard).join('')}</div>
-      ${judg.length ? '<div class="sechead"><h2>Judgment discussions</h2></div><div class="vgrid">' + judg.map(vcard).join('') + '</div>' : ''}
-      <div class="sechead"><h2>Learn from the speakers</h2><a href="#speakers">All speakers</a></div>
-      <div class="speakers">${topSpk.map(([id, n]) => '<a class="spk" href="#speaker-' + id + '"><span class="av">' + initials(spkName(id)) + '</span><span><b>' + esc(spkName(id)) + '</b><small>' + n + ' videos</small></span></a>').join('')}</div>
-      ${popular.length ? '<div class="sechead"><h2>Your recent searches</h2></div><div class="tries">' + popular.map(t => '<button class="chip" data-q="' + esc(t) + '">' + esc(t) + '</button>').join('') + '</div>' : ''}
+      <section class="featured alt">
+        <div class="fhead"><div><p class="eyebrow">Browse</p><h2>Subjects</h2></div><a class="fopen" href="#topics">All ${T.CATEGORIES.length} subjects</a></div>
+        <div class="subjects">${ranked.slice(0, 12).map(c => '<a href="#topic-' + c.id + '"><b>' + esc(c.label) + '</b><span>' + counts[c.id] + ' lectures</span></a>').join('')}</div>
+      </section>
+      <section class="featured">
+        <div class="fhead"><div><p class="eyebrow">Faculty</p><h2>Speakers</h2></div><a class="fopen" href="#speakers">All speakers</a></div>
+        <div class="speakers">${topSpk.map(([id, n]) => '<a class="spk" href="#speaker-' + id + '"><span class="av">' + initials(spkName(id)) + '</span><span><b>' + esc(spkName(id)) + '</b><small>' + n + ' lectures</small></span></a>').join('')}</div>
+      </section>
     `;
+    const showF = cat => {
+      const list = featList(cat);
+      $('#fgrid').innerHTML = list.slice(0, 8).map(fcard).join('') || '<p class="note">No lectures in this subject yet.</p>';
+      bindSave($('#fgrid'));
+      $('#fall').textContent = 'Show all ' + list.length + ' lectures';
+      $('#fall').href = cat ? '#topic-' + cat : '#lectures';
+      document.querySelectorAll('#fchips button').forEach(b => b.classList.toggle('on', b.dataset.f === cat));
+    };
+    document.querySelectorAll('#fchips button').forEach(b => b.addEventListener('click', () => showF(b.dataset.f)));
+    showF('');
     $('#heroSearch').addEventListener('submit', e => { e.preventDefault(); go($('#hq').value); });
+  }
+  function viewLectures() {
+    setNav('#lectures');
+    let cat = '', type = 'all';
+    main.innerHTML = '<section class="featured"><div class="fhead"><div><p class="eyebrow">Library</p><h2>All lectures</h2><p class="note">Every DGST lecture, live session and Short, newest first.</p></div></div>' +
+      '<div class="fchips" id="lchips">' + FEAT.map(([id, l]) => '<button data-f="' + id + '"' + (id === '' ? ' class="on"' : '') + '>' + l + '</button>').join('') + '</div>' +
+      '<div class="fchips" id="ltype">' + [['all', 'All types'], ['video', 'Lectures'], ['live', 'Live sessions'], ['short', 'Shorts']].map(([k, l]) => '<button data-t="' + k + '"' + (k === 'all' ? ' class="on"' : '') + '>' + l + '</button>').join('') + '</div>' +
+      '<p class="note" id="lcount"></p><div class="fgrid" id="lgrid"></div></section>';
+    const draw = () => {
+      const list = byLatest(LIB.videos.filter(v => (type === 'all' || v.type === type) && (!cat || v.categories.some(c => c.id === cat))));
+      $('#lcount').textContent = list.length + ' videos';
+      $('#lgrid').innerHTML = list.map(fcard).join('');
+      bindSave($('#lgrid'));
+    };
+    document.querySelectorAll('#lchips button').forEach(b => b.addEventListener('click', () => { cat = b.dataset.f; document.querySelectorAll('#lchips button').forEach(x => x.classList.toggle('on', x === b)); draw(); }));
+    document.querySelectorAll('#ltype button').forEach(b => b.addEventListener('click', () => { type = b.dataset.t; document.querySelectorAll('#ltype button').forEach(x => x.classList.toggle('on', x === b)); draw(); }));
+    draw();
   }
 
   // ---------- SEARCH ----------
@@ -595,8 +637,10 @@
   function route() {
     const h = location.hash.replace(/^#/, '');
     window.scrollTo(0, 0);
+    document.body.classList.toggle('home', !h || h === 'home' || !/^(search|lectures|topics|speakers|mine|help|status|admin|topic-|speaker-|watch-)/.test(h));
     if (!h || h === 'home') return viewHome();
     if (h === 'search') return viewSearch();
+    if (h === 'lectures') return viewLectures();
     if (h === 'topics') return viewTopics();
     if (h === 'speakers') return viewSpeakers();
     if (h === 'mine') return viewMine();

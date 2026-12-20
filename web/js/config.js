@@ -10,6 +10,8 @@ window.DGST_CONFIG = Object.assign({
   channelUrl: 'https://www.youtube.com/@DelhiGSTProfessionals',
   // Official DGST logo file placed in web/assets/ (leave empty to use assets/dgst-mark.svg)
   logo: '',
+  // Picture for the right side of the home banner (for example web/assets/hero.jpg). Empty = DGST seal artwork.
+  heroImage: '',
   // true = official YouTube embedded player inside the learning page
   embed: true,
   // true = show YouTube thumbnails (served by YouTube from i.ytimg.com)
