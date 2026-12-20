@@ -9,9 +9,9 @@ window.DGST_CONFIG = Object.assign({
   siteUrl: 'https://dgst-coder.github.io/dgst-library/',
   channelUrl: 'https://www.youtube.com/@DelhiGSTProfessionals',
   // Official DGST logo file placed in web/assets/ (leave empty to use assets/dgst-mark.svg)
-  logo: '',
+  logo: 'assets/dgst-logo.png',
   // Picture for the right side of the home banner (for example web/assets/hero.jpg). Empty = DGST seal artwork.
-  heroImage: '',
+  heroImage: 'assets/hero.jpg',
   // true = official YouTube embedded player inside the learning page
   embed: true,
   // true = show YouTube thumbnails (served by YouTube from i.ytimg.com)

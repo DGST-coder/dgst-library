@@ -87,7 +87,7 @@
     return cs.map(c => '<a class="tag ' + (c.coverage === 'main' ? 'main' : '') + '" href="#topic-' + c.id + '">' + esc(catLabel(c.id)) + '</a>').join('');
   }
   function vcard(v) {
-    const top = v.categories.find(c => c.coverage === 'main') || v.categories[0];
+    const top = (S.ctxCat && v.categories.find(c => c.id === S.ctxCat)) || v.categories.find(c => c.coverage === 'main') || v.categories[0];
     const sp = v.speakers.length ? ' · ' + v.speakers.map(x => esc(spkName(x.id))).join(', ') : '';
     return '<a class="vcard" href="' + pageHash(v.id) + '">' + thumb(v) + (top ? '<span class="kicker">' + esc((T.categoryById(top.id) || {}).label || '') + '</span>' : '') + '<h3>' + esc(v.title) + '</h3><div class="meta">' + fmtDate(v.publishDate) + sp + '</div></a>';
   }
@@ -117,7 +117,7 @@
   }
   const FEAT = [['', 'All'], ['itc', 'ITC'], ['judgments', 'Judgments'], ['notices', 'Notices'], ['ibc', 'IBC'], ['rcm', 'RCM'], ['moot', 'MOOT']];
   function fcard(v) {
-    const top = v.categories.find(c => c.coverage === 'main') || v.categories[0];
+    const top = (S.ctxCat && v.categories.find(c => c.id === S.ctxCat)) || v.categories.find(c => c.coverage === 'main') || v.categories[0];
     const sp = v.speakers.length ? ' · ' + v.speakers.map(x => esc(spkName(x.id))).join(', ') : '';
     const saved = !!user().bookmarks[v.id];
     return '<article class="fcard"><a class="fthumb" href="' + pageHash(v.id) + '" tabindex="-1" aria-hidden="true">' + thumb(v) + '</a><div class="fbody">' +
@@ -181,7 +181,7 @@
       </section>
     `;
     const showF = cat => {
-      const list = featList(cat);
+      const list = featList(cat); S.ctxCat = cat;
       $('#fgrid').innerHTML = list.slice(0, 8).map(fcard).join('') || '<p class="note">No lectures in this subject yet.</p>';
       bindSave($('#fgrid'));
       $('#fall').textContent = 'Show all ' + list.length + ' lectures';
@@ -201,7 +201,7 @@
       '<p class="note" id="lcount"></p><div class="fgrid" id="lgrid"></div></section>';
     const draw = () => {
       const list = byLatest(LIB.videos.filter(v => (type === 'all' || v.type === type) && (!cat || v.categories.some(c => c.id === cat))));
-      $('#lcount').textContent = list.length + ' videos';
+      S.ctxCat = cat; $('#lcount').textContent = list.length + ' videos';
       $('#lgrid').innerHTML = list.map(fcard).join('');
       bindSave($('#lgrid'));
     };
@@ -301,6 +301,7 @@
   function viewTopic(id) {
     setNav('#topics');
     const c = T.categoryById(id); if (!c) return viewTopics();
+    S.ctxCat = id;
     const vids = LIB.videos.filter(v => v.categories.some(k => k.id === id));
     listView(c.label, vids.length + ' video' + (vids.length === 1 ? '' : 's') + '. “Main topic” means the subject appears in the title (or dominates the transcript); “also discussed” means it is only mentioned.', vids, v => v.categories.some(k => k.id === id && k.coverage === 'main'));
   }
@@ -637,6 +638,7 @@
   function route() {
     const h = location.hash.replace(/^#/, '');
     window.scrollTo(0, 0);
+    S.ctxCat = '';
     document.body.classList.toggle('home', !h || h === 'home' || !/^(search|lectures|topics|speakers|mine|help|status|admin|topic-|speaker-|watch-)/.test(h));
     if (!h || h === 'home') return viewHome();
     if (h === 'search') return viewSearch();

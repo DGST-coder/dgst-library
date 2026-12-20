@@ -433,3 +433,7 @@ body.home .top{display:none}
   .top-row{grid-template-columns:auto minmax(0,1fr)}
 }
 @media (max-width:700px){.subjects{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.subjects a{padding:10px 12px}.subjects b{font-size:14px}.hart{min-height:200px}.hart .seal{width:120px}.speakers{grid-template-columns:minmax(0,1fr)}}
+.hart.photo{min-height:440px;background:#0a2246}
+.hart.photo img{object-position:55% 30%}
+.logo{background:#fff}
+@media (max-width:900px){.hart.photo{min-height:380px}.hart.photo img{object-position:50% 25%}}
