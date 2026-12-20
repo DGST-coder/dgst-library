@@ -28,6 +28,10 @@ jobs:
         with: { node-version: 20 }
       - run: npm install --omit=dev
         working-directory: pipeline
+      - name: Check settings (shows only whether each key is present)
+        run: |
+          echo "YouTube key present: $([ -n "$YT_API_KEY" ] && echo yes || echo no) (length ${#YT_API_KEY})"
+          echo "Caption sign-in present: $([ -n "$YT_REFRESH_TOKEN" ] && echo yes || echo no)"
       - name: Import new videos (YouTube Data API key)
         if: env.YT_API_KEY != ''
         run: node import-youtube.mjs
