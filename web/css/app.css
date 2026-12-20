@@ -237,3 +237,4 @@ h1,h2{letter-spacing:-.02em}
 .foot{background:var(--brand);color:#c6d3ea;border-top:0;margin-top:64px;padding:26px 0}
 .foot a{color:#fff}
 @media (prefers-reduced-motion:reduce){.feature{transform:none}.cat:hover{transform:none}}
+@media (max-width:520px){.mini{display:none}.hero .chip:nth-child(n+6){display:none}.top{position:static}}

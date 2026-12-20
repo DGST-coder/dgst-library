@@ -120,7 +120,7 @@
     const vids = LIB.videos;
     const counts = catCounts();
     const latest = [...vids].filter(v => v.type !== 'short').sort((a, b) => b.publishDate.localeCompare(a.publishDate)).slice(0, 8);
-    const judg = [...vids].filter(v => v.categories.some(c => c.id === 'judgments' && c.coverage === 'main')).sort((a, b) => b.publishDate.localeCompare(a.publishDate)).slice(0, 4);
+    const judg = [...vids].filter(v => v.categories.some(c => c.id === 'judgments' && c.coverage === 'main')).sort((a, b) => b.publishDate.localeCompare(a.publishDate)).slice(0, 6);
     const spk = {}; for (const v of vids) for (const s of v.speakers) spk[s.id] = (spk[s.id] || 0) + 1;
     const topSpk = Object.entries(spk).sort((a, b) => b[1] - a[1]).slice(0, 8);
     const log = store.get('log', { searches: [] });
