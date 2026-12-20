@@ -74,7 +74,8 @@
   // ---------- shared pieces ----------
   function thumb(v, t) {
     const dur = v.seconds ? '<span class="dur">' + fmtT(v.seconds) + '</span>' : '';
-    if (C.thumbnails) return '<div class="thumb"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(v.id) + '/mqdefault.jpg">' + dur + '</div>';
+    const badge = v.type !== 'video' ? '<span class="badge">' + esc(TYPE_LABEL[v.type]) + '</span>' : '';
+    if (C.thumbnails) return '<div class="thumb"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(v.id) + '/hqdefault.jpg">' + badge + dur + '</div>';
     return '<div class="thumb"><div class="noimg">' + esc(TYPE_LABEL[v.type]) + (t != null ? ' · from ' + fmtT(t) : '') + '</div>' + dur + '</div>';
   }
   function speakersLine(v) {
@@ -86,7 +87,9 @@
     return cs.map(c => '<a class="tag ' + (c.coverage === 'main' ? 'main' : '') + '" href="#topic-' + c.id + '">' + esc(catLabel(c.id)) + '</a>').join('');
   }
   function vcard(v) {
-    return '<a class="vcard" href="' + pageHash(v.id) + '">' + thumb(v) + '<h3>' + esc(v.title) + '</h3><div class="meta">' + esc(TYPE_LABEL[v.type]) + ' · ' + fmtDate(v.publishDate) + ' · ' + speakersLine(v) + '</div></a>';
+    const top = v.categories.find(c => c.coverage === 'main') || v.categories[0];
+    const sp = v.speakers.length ? ' · ' + v.speakers.map(x => esc(spkName(x.id))).join(', ') : '';
+    return '<a class="vcard" href="' + pageHash(v.id) + '">' + thumb(v) + (top ? '<span class="kicker">' + esc((T.categoryById(top.id) || {}).label || '') + '</span>' : '') + '<h3>' + esc(v.title) + '</h3><div class="meta">' + fmtDate(v.publishDate) + sp + '</div></a>';
   }
   function highlight(text, words) {
     let h = esc(text);
@@ -125,30 +128,42 @@
     const popular = Object.entries(pop).sort((a, b) => b[1] - a[1]).slice(0, 8).map(x => x[0]);
     const hours = Math.round(vids.reduce((a, v) => a + v.seconds, 0) / 3600);
     const trCount = vids.filter(v => v.segmentCount).length;
+    const feat = latest[0], side = latest.slice(1, 3);
+    const nSpk = Object.keys(spk).length;
+    const ranked = T.CATEGORIES.filter(c => counts[c.id]).sort((x, y) => counts[y.id] - counts[x.id]);
+    const maxC = ranked.length ? counts[ranked[0].id] : 1;
+    const initials = n => esc(n.replace(/\(.*?\)|Adv\.|CA|CS|Dr\.|Sh\.|Shri/g, '').trim().split(/\s+/).slice(0, 2).map(w => w[0] || '').join('').toUpperCase());
+    const pic = C.thumbnails && feat
+      ? '<div class="showcase"><a class="feature" href="' + pageHash(feat.id) + '"><div class="fimg"><img alt="" src="https://i.ytimg.com/vi/' + esc(feat.id) + '/hqdefault.jpg"><span class="play" aria-hidden="true"></span></div><div class="fcap"><small>Latest lecture · ' + fmtDate(feat.publishDate) + '</small><b>' + esc(feat.title) + '</b></div></a>' +
+        '<div class="mini">' + side.map(v => '<a href="' + pageHash(v.id) + '"><img alt="" src="https://i.ytimg.com/vi/' + esc(v.id) + '/mqdefault.jpg"><span>' + esc(v.title) + '</span></a>').join('') + '</div></div>'
+      : '<div class="showcase plain"><div class="bigfig"><b>' + vids.length + '</b><span>DGST lectures, live sessions and Shorts, searchable by topic, section, judgment and speaker</span></div></div>';
     main.innerHTML = `
       <section class="hero">
-        <div>
-          <h1>Find any DGST lecture <span>in seconds</span></h1>
-          <p class="lead">Search ${vids.length} lectures, live sessions and Shorts from Delhi GST Professionals by topic, section, judgment or speaker. Open a lecture at the exact point where it is discussed.</p>
-          <form class="bigsearch" id="heroSearch" role="search"><label class="sr" for="hq">Search</label><input id="hq" type="search" placeholder="Try: Section 74 limitation, RCM, अपील, SV Sir ITC" enterkeyhint="search"><button>Search</button></form>
-          <div class="tries">${TRIES.map(t => '<button class="chip" data-q="' + esc(t) + '">' + esc(t) + '</button>').join('')}</div>
-        </div>
-        <div class="stats">
-          <div class="stat key"><b>${vids.length}</b><span>videos in the library</span></div>
-          <div class="stat"><b>${hours}</b><span>hours of lectures</span></div>
-          <div class="stat"><b>${Object.keys(counts).length}</b><span>subjects in use</span></div>
-          <div class="stat"><b>${trCount}</b><span>with searchable transcript${trCount === 1 ? '' : 's'}</span></div>
+        <div class="hero-in">
+          <div class="hero-text">
+            <p class="over">Delhi GST Professionals · Knowledge Library</p>
+            <h1>Every DGST lecture, searchable to the minute</h1>
+            <p class="lead">Type a topic, section, judgment or speaker, in English, Hindi or Hinglish. Open the lecture with notes, quiz and chapters.</p>
+            <form class="bigsearch" id="heroSearch" role="search"><label class="sr" for="hq">Search</label><input id="hq" type="search" placeholder="Section 74 limitation, RCM, अपील, SV Sir ITC" enterkeyhint="search"><button>Search</button></form>
+            <div class="tries">${TRIES.slice(0, 8).map(t => '<button class="chip" data-q="' + esc(t) + '">' + esc(t) + '</button>').join('')}</div>
+          </div>
+          ${pic}
         </div>
       </section>
-      <h2>Subjects</h2>
-      <div class="cats">${T.CATEGORIES.map(c => '<a class="cat ' + (counts[c.id] ? '' : 'zero') + '" href="#topic-' + c.id + '">' + esc(c.label) + '<em>' + (counts[c.id] || 0) + '</em></a>').join('')}</div>
-      <h2>Latest lectures</h2>
+      <section class="figs">
+        <div><b>${vids.length}</b><span>lectures, live sessions and Shorts</span></div>
+        <div><b>${hours}</b><span>hours of teaching</span></div>
+        <div><b>${ranked.length}</b><span>GST subjects</span></div>
+        <div><b>${nSpk}</b><span>speakers named</span></div>
+      </section>
+      <div class="sechead"><h2>Browse by subject</h2><a href="#topics">All ${T.CATEGORIES.length} subjects</a></div>
+      <div class="cats">${ranked.slice(0, 12).map(c => '<a class="cat" href="#topic-' + c.id + '"><span>' + esc(c.label) + '</span><em>' + counts[c.id] + ' videos</em><i style="width:' + Math.max(6, Math.round(counts[c.id] / maxC * 100)) + '%"></i></a>').join('')}</div>
+      <div class="sechead"><h2>Latest lectures</h2></div>
       <div class="vgrid">${latest.map(vcard).join('')}</div>
-      ${judg.length ? '<h2>Latest judgment discussions</h2><div class="vgrid">' + judg.map(vcard).join('') + '</div>' : ''}
-      <h2>By speaker</h2>
-      <div class="speakers">${topSpk.map(([id, n]) => '<a class="cat" href="#speaker-' + id + '">' + esc(spkName(id)) + '<em>' + n + '</em></a>').join('')}</div>
-      <p class="note" style="margin-top:8px"><a href="#speakers">All speakers</a> · Speakers are taken only from names written in each video's title or description.</p>
-      ${popular.length ? '<h2>Popular searches on this device</h2><div class="tries">' + popular.map(t => '<button class="chip" data-q="' + esc(t) + '">' + esc(t) + '</button>').join('') + '</div>' : ''}
+      ${judg.length ? '<div class="sechead"><h2>Judgment discussions</h2></div><div class="vgrid">' + judg.map(vcard).join('') + '</div>' : ''}
+      <div class="sechead"><h2>Learn from the speakers</h2><a href="#speakers">All speakers</a></div>
+      <div class="speakers">${topSpk.map(([id, n]) => '<a class="spk" href="#speaker-' + id + '"><span class="av">' + initials(spkName(id)) + '</span><span><b>' + esc(spkName(id)) + '</b><small>' + n + ' videos</small></span></a>').join('')}</div>
+      ${popular.length ? '<div class="sechead"><h2>Your recent searches</h2></div><div class="tries">' + popular.map(t => '<button class="chip" data-q="' + esc(t) + '">' + esc(t) + '</button>').join('') + '</div>' : ''}
     `;
     $('#heroSearch').addEventListener('submit', e => { e.preventDefault(); go($('#hq').value); });
   }
@@ -600,6 +615,7 @@
   });
   $('#topSearch').addEventListener('submit', ev => { ev.preventDefault(); go($('#q').value); });
   window.addEventListener('hashchange', route);
+  document.addEventListener('error', ev => { const im = ev.target; if (im.tagName !== 'IMG' || !/i\.ytimg\.com/.test(im.src)) return; if (!/mqdefault/.test(im.src)) im.src = im.src.replace(/\w+default\.jpg$/, 'mqdefault.jpg'); else im.style.visibility = 'hidden'; }, true);
   if (C.showAdmin === false) { const al = $('#adminLink'); if (al) al.remove(); }
   load().then(() => {
     // permanent links: ?v=VIDEO_ID&t=SECONDS and ?q=search
