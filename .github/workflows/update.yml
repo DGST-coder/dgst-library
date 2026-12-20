@@ -29,8 +29,13 @@ jobs:
       - run: npm install --omit=dev
         working-directory: pipeline
       - name: Check settings (shows only whether each key is present)
+        env:
+          ALL_SECRETS: ${{ toJSON(secrets) }}
+          ALL_VARS: ${{ toJSON(vars) }}
         run: |
           echo "YouTube key present: $([ -n "$YT_API_KEY" ] && echo yes || echo no) (length ${#YT_API_KEY})"
+          echo "Secret names this run can see: $(echo "$ALL_SECRETS" | jq -r 'keys | join(", ")')"
+          echo "Variable names this run can see: $(echo "$ALL_VARS" | jq -r 'keys | join(", ")')"
           echo "Caption sign-in present: $([ -n "$YT_REFRESH_TOKEN" ] && echo yes || echo no)"
       - name: Import new videos (YouTube Data API key)
         if: env.YT_API_KEY != ''
