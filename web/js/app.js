@@ -298,11 +298,44 @@
       (refV.length ? '<h2>Also discussed in (' + refV.length + ')</h2><div class="vgrid">' + refV.sort(byDate).map(vcard).join('') + '</div>' : '') +
       (!vids.length ? '<div class="empty"><h3>No video in this subject yet.</h3><p>This subject has no matching lecture in the current data. It is listed so DGST can see the gap.</p></div>' : '');
   }
+  // Moot Tribunal tab: hearings grouped by the type of appeal, so a member can go straight to an issue.
+  const MOOT_GROUPS = [
+    ['Export, import and place of supply', ['exim', 'pos', 'customs']],
+    ['Input Tax Credit appeals', ['itc', 'isd']],
+    ['Refund appeals', ['refunds']],
+    ['Registration and RC cancellation', ['registration']],
+    ['Valuation, supply, job work and works contract', ['valuation', 'supply', 'workscontract', 'tos']],
+    ['Pre-deposit, limitation and appeal procedure', ['appeals', 'limitation', 'gstat']]
+  ];
+  function viewMoot(c, vids) {
+    setNav('#topic-moot');
+    const byDate = (a, b) => b.publishDate.localeCompare(a.publishDate);
+    // Full-day sessions, multi-case days and highlight clips go to their own group, not under one issue.
+    const isSession = v => v.type === 'short' || /\blive\b|session|highlight|seminar|panel|continues|dated/i.test(v.title);
+    const left = new Set(vids.filter(v => !isSession(v)).map(v => v.id)), parts = [];
+    const nav = [];
+    MOOT_GROUPS.forEach(([label, ids], i) => {
+      const g = vids.filter(v => left.has(v.id) && v.categories.some(k => ids.includes(k.id)));
+      g.forEach(v => left.delete(v.id));
+      if (g.length) { nav.push('<a class="cat" href="#mg' + i + '" data-jump="mg' + i + '">' + esc(label) + '<em>' + g.length + '</em></a>');
+        parts.push('<h2 id="mg' + i + '">' + esc(label) + ' (' + g.length + ')</h2><div class="vgrid">' + g.sort(byDate).map(vcard).join('') + '</div>'); }
+    });
+    const other = vids.filter(v => left.has(v.id));
+    if (other.length) { nav.push('<a class="cat" href="#mg8" data-jump="mg8">Other issues<em>' + other.length + '</em></a>');
+      parts.push('<h2 id="mg8">Other issues (' + other.length + ')</h2><div class="vgrid">' + other.sort(byDate).map(vcard).join('') + '</div>'); }
+    const rest = vids.filter(isSession);
+    if (rest.length) { nav.push('<a class="cat" href="#mg9" data-jump="mg9">Full Moot Tribunal sessions and highlights<em>' + rest.length + '</em></a>');
+      parts.push('<h2 id="mg9">Full Moot Tribunal sessions and highlights (' + rest.length + ')</h2><div class="vgrid">' + rest.sort(byDate).map(vcard).join('') + '</div>'); }
+    main.innerHTML = '<h1 style="margin-top:24px">' + esc(c.label) + '</h1><p class="note">' + vids.length +
+      ' DGST Moot Tribunal hearings and sessions, grouped by the type of appeal. Each hearing is listed once, under its main issue.</p><div class="cats">' + nav.join('') + '</div>' + parts.join('');
+    main.querySelectorAll('[data-jump]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const t = document.getElementById(a.dataset.jump); if (t) t.scrollIntoView({ behavior: 'smooth' }); }));
+  }
   function viewTopic(id) {
     setNav('#topics');
     const c = T.categoryById(id); if (!c) return viewTopics();
     S.ctxCat = id;
     const vids = LIB.videos.filter(v => v.categories.some(k => k.id === id));
+    if (id === 'moot') return viewMoot(c, vids);
     listView(c.label, vids.length + ' video' + (vids.length === 1 ? '' : 's') + '. “Main topic” means the subject is named in the video’s title; “also discussed” means it is not in the title but the description discusses it more than once. A single passing mention is not enough to list a video here, but search still finds it.', vids, v => v.categories.some(k => k.id === id && k.coverage === 'main'));
   }
   function viewSpeakers() {
