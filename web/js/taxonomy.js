@@ -71,7 +71,7 @@
     { id: 'limitation', label: 'Limitation and Condonation of Delay', rx: ['condon(e|ed|ation)\\b', 'limitation', 'time[- ]barred', 'delay in filing', 'section 107\\(4\\)'] },
     { id: 'litigation', label: 'Litigation and Drafting', rx: ['litigation', 'drafting', 'draft an appeal', 'jurisdiction', 'natural justice', 'litigation strategy', '\\bwrits?\\b'] },
     { id: 'penalty', label: 'Interest and Penalty', rx: ['§penalty', 'interest (on|under|liability|u/s)', 'section 50\\b', 'section 122\\b', 'section 125\\b', 'late fee'] },
-    { id: 'judgments', label: 'Judicial Pronouncements', rx: ['§judgment', '\\bhc\\b', ' v\\. ', ' vs\\.? '] },
+    { id: 'judgments', label: 'Judicial Pronouncements', rx: ['§judgment', '\\bhc\\b', 'case discussed', 'safari retreats', 'bharti airtel', ' v\\. ', ' vs?\\.? (the )?(commissioner|union|state|uoi|assistant|deputy|joint|additional|principal|sales tax|cce|cit|dcit)'] },
     { id: 'constitutional', label: 'Constitutional Law', rx: ['constitution', 'constitutional', 'article \\d+', 'delegated legislation', 'rules? (cannot )?override'] },
     { id: 'ibc', label: 'IBC', rx: ['§ibc'] },
     { id: 'incometax', label: 'Income Tax', rx: ['§it', 'house property', 'digital assets', 'residential status', 'rental income'] },
