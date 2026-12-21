@@ -73,7 +73,7 @@
 
   // ---------- sharing (WhatsApp / native share) and subscribe ----------
   const CHANNEL = 'https://www.youtube.com/@DelhiGSTProfessionals';
-  const SUB_URL = CHANNEL + '?sub_confirmation=1';
+  const SUB_URL = 'https://www.youtube.com/channel/UCQRdOyx4msMcj3StJ9KylnQ?sub_confirmation=1';
   const pageLink = hash => (siteBase() || (location.origin + location.pathname)) + (hash || '');
   function waShare(text, url) { window.open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener'); }
   async function shareAny(title, url) {
@@ -714,6 +714,18 @@
   }
 
   // ---------- router ----------
+  // Returning visitors: if a newer version of the site has been published, reload once so they
+  // get the new design without a hard refresh (GitHub Pages lets browsers keep the page for 10 minutes).
+  (async () => {
+    try {
+      const mine = ((document.querySelector('script[src*="app.js?v="]') || {}).src || '').match(/v=(\d+)/);
+      const html = await fetch(location.pathname + '?_=' + Date.now(), { cache: 'no-store' }).then(r => r.text());
+      const live = html.match(/app\.js\?v=(\d+)/);
+      if (mine && live && live[1] !== mine[1] && sessionStorage.getItem('dgstReloaded') !== live[1]) {
+        sessionStorage.setItem('dgstReloaded', live[1]); location.reload();
+      }
+    } catch (e) { /* offline or blocked: keep the current version */ }
+  })();
   const fs = document.getElementById('footShare');
   if (fs) fs.addEventListener('click', e => { e.preventDefault(); shareAny('DGST Knowledge Library – every DGST lecture, judgment and Moot Tribunal, searchable and free', pageLink('')); });
   function route() {
