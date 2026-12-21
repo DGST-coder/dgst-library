@@ -73,6 +73,21 @@ function findCases(src) {
  * Coverage: "main" when the topic is in the title (or dominates the transcript),
  * "reference" when it only appears in the description / a few transcript lines.
  */
+const CUE_BEFORE = /(\bby|presented by|argued by|speakers?|counsel( for [a-z ]+)?|faculty|presenter|session of|address(ed)? by|insights? (of|from))\s*[:\-–]?\s*((adv|advocate|ca|dr|shri|mr|ms|mrs|cma|cs)\.?\s*)*$/i;
+const CUE_AFTER = /^[^.\n]{0,40}?\s[–-]\s*\d{1,2}:\d{2}|^\W*(sir\W+|ji\W+)?(presents|presented|explains|explained|delivers|discusses|discussed|shares|shared|analy[sz]es|focuses|takes|walks|beautifully|argued|speaks|addresses)/i;
+function speaksIn(id, description) {
+  const sp = T.speakerById(id); if (!sp || id === 'sushil-verma') return true;
+  const text = String(description || '');
+  for (const r of sp.rx) {
+    const re = new RegExp(r.replace(/^§\w+$/, '(?!)'), 'gi'); let m;
+    while ((m = re.exec(text))) {
+      if (CUE_BEFORE.test(text.slice(Math.max(0, m.index - 60), m.index))) return true;
+      if (CUE_AFTER.test(text.slice(m.index + m[0].length, m.index + m[0].length + 80))) return true;
+    }
+  }
+  return false;
+}
+
 export function classifyVideo({ title, description, playlists = [], transcriptText = '' }) {
   // Hashtags (#gstlitigation, #dgst …) in descriptions are channel boilerplate, not the topic,
   // so they are ignored there. In a title the words are kept ("GST#Place of Supply").
@@ -96,7 +111,10 @@ export function classifyVideo({ title, description, playlists = [], transcriptTe
 
   // Speakers: names in the title take priority; otherwise names in the description.
   let spk = T.speakersFor(tTitle).map(h => ({ ...h, source: 'title' }));
-  if (!spk.length) spk = T.speakersFor(tDesc).map(h => ({ ...h, source: 'description' }));
+  // From the description, a person counts as a speaker only when the text says they speak:
+  // "by Adv. X", "Speaker: X", "X explains …", "argued by X", or a timestamp next to the name.
+  // A name in a list of guests, judges, organisers or thanks is not enough.
+  if (!spk.length) spk = T.speakersFor(tDesc).filter(h => speaksIn(h.id, description)).map(h => ({ ...h, source: 'description' }));
 
   const categories = catsAll.map(h => ({
     id: h.id,
