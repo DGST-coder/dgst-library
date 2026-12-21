@@ -37,6 +37,7 @@ jobs:
         working-directory: pipeline
       - name: Import captions (OAuth of the channel owner; 4 videos a run x 8 runs = about 32 a day within the free quota)
         if: env.YT_REFRESH_TOKEN != ''
+        continue-on-error: true
         run: node import-captions.mjs --limit 4
         working-directory: pipeline
       - name: AI drafts (PAID, off by default - runs only if repository variable ENABLE_PAID_AI is 'true')

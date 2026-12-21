@@ -15,11 +15,13 @@ export async function ytGet(resource, params, { oauth = false } = {}) {
 
 // OAuth for the channel owner (needed only for captions.download and description updates).
 let cached = null;
+// Secrets pasted from OAuth Playground may be URL-encoded (1%2F%2F...) or carry quotes/spaces.
+const clean = v => { let s = String(v).trim().replace(/^["']|["']$/g, '').trim(); if (/%[0-9A-Fa-f]{2}/.test(s)) { try { s = decodeURIComponent(s); } catch {} } return s; };
 export async function accessToken() {
   if (cached && cached.exp > Date.now() + 60000) return cached.token;
   const body = new URLSearchParams({
-    client_id: need('YT_CLIENT_ID'), client_secret: need('YT_CLIENT_SECRET'),
-    refresh_token: need('YT_REFRESH_TOKEN'), grant_type: 'refresh_token'
+    client_id: clean(need('YT_CLIENT_ID')), client_secret: clean(need('YT_CLIENT_SECRET')),
+    refresh_token: clean(need('YT_REFRESH_TOKEN')), grant_type: 'refresh_token'
   });
   const r = await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body });
   if (!r.ok) throw new Error('OAuth token refresh failed: ' + await r.text());
