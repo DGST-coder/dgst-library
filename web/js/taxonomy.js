@@ -98,6 +98,8 @@
   ];
 
   // ---------- 3. Speakers ----------
+  // Chief guests and dignitaries who only praise or greet DGST (e.g. Shri Praveen Khandelwal, MP)
+  // are not speakers and are deliberately not listed here (DGST decision, 21 Dec 2026).
   // A name is recorded only if it is written in the video's own title or description.
   const SPEAKERS = [
     { id: 'sushil-verma', name: 'Adv. Sushil Verma (SV Sir)', rx: ['§sv', '\\bby sv\\b', '\\bwith sv\\b', '\\bsv[- ]interplay', '\\bsv (explains|discusses)\\b', 'my take - by sv'] },
@@ -121,8 +123,8 @@
     { id: 'kp-singh', name: 'CA K P Singh', rx: ['k\\.? ?p\\.? singh'] },
     { id: 'kumar-jee-bhat', name: 'Adv. Kumar Jee Bhat', rx: ['kumar j(ee|i) bhat'] },
     { id: 'arpita-aggarwal', name: 'Adv. Arpita Aggarwal', rx: ['arpita aggarwal'] },
-    { id: 'hc-bhatia', name: 'Adv. H.C. Bhatia', rx: ['h\\.? ?c\\.? bhatia', '\\bhcb sir\\b', 'bhatia sir'] },
-    { id: 'praveen-khandelwal', name: 'Shri Praveen Khandelwal, MP', rx: ['pr[ae]?veen khandelwal'] }
+    { id: 'hc-bhatia', name: 'Adv. H.C. Bhatia', rx: ['h\\.? ?c\\.? bhatia', '\\bhcb sir\\b', 'bhatia sir'] }
+
   ];
 
   // Words ignored in natural-language queries ("show all videos on ITC").

@@ -130,6 +130,9 @@ export function classifyVideo({ title, description, playlists = [], transcriptTe
   categories.forEach(c => { if (c.id === 'moot' && /^\s*gst appeal\s*:/i.test(title)) c.coverage = 'main'; });
   const mootOnly = categories.some(c => c.id === 'moot' && c.coverage === 'main') && !/\blive\b|\bsession\b/i.test(title);
   if (mootOnly) spk = [];
+  // Chief guests, messages of appreciation and recognitions are not lectures: no speaker credit.
+  if (/chief guest|appreciation by|message by|recogni[sz]ed by|felicitat/i.test(title + ' ' + description))
+    spk = spk.filter(s => s.id === 'sushil-verma' && !/appreciation by|message by|recogni[sz]ed by/i.test(title));
   if (spk.some(s => s.id === 'sushil-verma')) categories.push({ id: 'svsir', coverage: 'main', rule: 'speaker: Adv. Sushil Verma' });
 
   return {
