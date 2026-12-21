@@ -11,7 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { ytAuthed } from './lib/google.mjs';
+import { ytAuthed, ytDownloadCaption } from './lib/google.mjs';
 import { root, readJSON, writeJSON, flag, opt } from './lib/env.mjs';
 const require = createRequire(import.meta.url);
 const CAP = require('../web/js/captions.js');
@@ -56,7 +56,7 @@ let done = 0, tried = 0, failsInRow = 0;
 async function download(id) {
   let last;
   for (const tfmt of ['vtt', 'srt', null]) {
-    try { return await ytAuthed('GET', 'captions/' + id, tfmt ? { tfmt } : {}); }
+    try { return await ytDownloadCaption(id, tfmt); }
     catch (e) { last = e; if (!/Unsupported Output Format/i.test(e.message)) throw e; }
   }
   throw last;

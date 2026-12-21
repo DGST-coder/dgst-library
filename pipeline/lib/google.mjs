@@ -46,3 +46,13 @@ export function isoSeconds(d) {
   return (+(m[1] || 0)) * 86400 + (+(m[2] || 0)) * 3600 + (+(m[3] || 0)) * 60 + (+(m[4] || 0));
 }
 export const channelId = () => env('CHANNEL_ID', 'UCQRdOyx4msMcj3StJ9KylnQ');
+
+// captions.download returns the file itself. Send no JSON content-type: the API reads it as a
+// request for JSON output and answers "Unsupported Output Format".
+export async function ytDownloadCaption(id, tfmt) {
+  const url = new URL(API + 'captions/' + id);
+  if (tfmt) url.searchParams.set('tfmt', tfmt);
+  const r = await fetch(url, { headers: { Authorization: 'Bearer ' + await accessToken(), Accept: '*/*' } });
+  if (!r.ok) throw new Error(`YouTube API GET captions/${id} ${r.status}: ${await r.text()}`);
+  return r.text();
+}
