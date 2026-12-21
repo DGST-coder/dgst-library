@@ -98,7 +98,8 @@
   ];
 
   // ---------- 3. Speakers ----------
-  // Chief guests and dignitaries who only praise or greet DGST (e.g. Shri Praveen Khandelwal, MP)
+  // Chief guests and dignitaries who only praise or greet DGST (e.g. Shri Praveen Khandelwal, MP;
+  // Adv. H.C. Bhatia; Delhi GST Asst. Commissioner Mr. Dinesh Gondiyal)
   // are not speakers and are deliberately not listed here (DGST decision, 21 Dec 2026).
   // A name is recorded only if it is written in the video's own title or description.
   const SPEAKERS = [
@@ -123,7 +124,6 @@
     { id: 'kp-singh', name: 'CA K P Singh', rx: ['k\\.? ?p\\.? singh'] },
     { id: 'kumar-jee-bhat', name: 'Adv. Kumar Jee Bhat', rx: ['kumar j(ee|i) bhat'] },
     { id: 'arpita-aggarwal', name: 'Adv. Arpita Aggarwal', rx: ['arpita aggarwal'] },
-    { id: 'hc-bhatia', name: 'Adv. H.C. Bhatia', rx: ['h\\.? ?c\\.? bhatia', '\\bhcb sir\\b', 'bhatia sir'] }
 
   ];
 
