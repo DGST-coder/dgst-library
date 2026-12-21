@@ -74,14 +74,13 @@ function findCases(src) {
  * "reference" when it only appears in the description / a few transcript lines.
  */
 export function classifyVideo({ title, description, playlists = [], transcriptText = '' }) {
-  // Hashtags (#gstlitigation, #dgst …) are channel boilerplate, not the topic.
-  // They are ignored, except in a title made only of hashtags.
+  // Hashtags (#gstlitigation, #dgst …) in descriptions are channel boilerplate, not the topic,
+  // so they are ignored there. In a title the words are kept ("GST#Place of Supply").
   const noTags = x => String(x || '').replace(/#[\p{L}\p{N}_]+/gu, ' ');
-  const titleWords = noTags(title).split(/\s+/).filter(w => w.length > 2 && !/^dgst$/i.test(w));
   // A very short description (under 30 words, e.g. "DGST Series … - GST Registration by …")
   // usually just names the topic that a generic title leaves out, so it counts like the title.
   const shortDesc = noTags(description).split(/\s+/).filter(Boolean).length < 30 ? noTags(description) : '';
-  const tTitle = T.tag((titleWords.length >= 2 ? noTags(title) : String(title || '').replace(/#/g, ' ')) + ' ' + shortDesc);
+  const tTitle = T.tag(String(title || '').replace(/#/g, ' ') + ' ' + shortDesc);
   const tDesc = T.tag(noTags(description));
   const tTr = T.tag(transcriptText);
   const tAll = tTitle + ' ' + tDesc + ' ' + T.tag(playlists.join(' ')) + ' ' + tTr;

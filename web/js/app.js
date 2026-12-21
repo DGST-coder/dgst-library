@@ -115,7 +115,7 @@
     for (const v of LIB.videos) for (const c of v.categories) m[c.id] = (m[c.id] || 0) + 1;
     return m;
   }
-  const FEAT = [['', 'All'], ['itc', 'ITC'], ['judgments', 'Judgments'], ['notices', 'Notices'], ['ibc', 'IBC'], ['rcm', 'RCM'], ['moot', 'MOOT'], ['labour', 'Labour Codes'], ['workscontract', 'Works Contract'], ['events', 'DGST Events']];
+  const FEAT = [['', 'All'], ['itc', 'ITC'], ['judgments', 'Judgments'], ['notices', 'Notices'], ['ibc', 'IBC'], ['rcm', 'RCM'], ['moot', 'MOOT'], ['labour', 'Labour Codes'], ['workscontract', 'Works Contract'], ['events', 'DGST Events'], ['limitation', 'Condonation & Limitation']];
   function fcard(v) {
     const top = (S.ctxCat && v.categories.find(c => c.id === S.ctxCat)) || v.categories.find(c => c.coverage === 'main') || v.categories[0];
     const sp = v.speakers.length ? ' · ' + v.speakers.map(x => esc(spkName(x.id))).join(', ') : '';
