@@ -1,822 +1,821 @@
 {
  "6YGITx2C_94": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:54.918Z"
+  "error": "YouTube API GET captions/AUieDaateVKuRLal9wZoP5EyjCXb8JLHIrmy84_uT_SCBRG1x00 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:37.446Z"
  },
  "HR9olVbQR4U": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:54.986Z"
+  "error": "YouTube API GET captions/AUieDaZotitpIALFyf-af96KhGrSSm82pEJmS3C11R0EKB5Powg 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:37.770Z"
  },
  "Xy7TUVj2EGU": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.036Z"
+  "error": "YouTube API GET captions/AUieDaYaDc8UjeN40I8Sg0Us0DgAUMSJlyLzCTpRH-euzDfftN0 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:38.028Z"
  },
  "s5FKhF9ndL8": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.087Z"
+  "error": "YouTube API GET captions/AUieDaYQfClUDppAlzQuLTR4nmnsCUgPmF8QSicHleYSJOitN1E 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:38.281Z"
  },
  "ZU04x5BomUg": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.159Z"
+  "error": "YouTube API GET captions/AUieDaYePeZkVucqXSTtWpCVCuncs7nDT8BTbAbw85PrQIgOAAA 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:38.545Z"
  },
  "UHadKIK-KQc": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.219Z"
+  "error": "YouTube API GET captions/AUieDaawHQSuHjUkqYNr5eZKTtOaf0GsUkHZHijxt4rZwoS9 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:16:38.837Z"
  },
  "HaAiuFNEMC4": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.268Z"
+  "error": "YouTube API GET captions/AUieDaYMjgKgOInj05-bJ8gYlTbI2REfWwETrU1aM-WNA-HDZ4g 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:39.029Z"
  },
  "fhsGHGfg260": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.321Z"
+  "error": "YouTube API GET captions/AUieDaYdWHrc3bd0w62lWuWHqmT7GPJh9NlqZ8Kiicl2a_eREh0 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:39.184Z"
  },
  "2QtDXF7CfAw": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.370Z"
+  "error": "YouTube API GET captions/AUieDaYQKEyXWV4cJ3IDGGMEvsjhPs2EDjnN_qD0huqRL04Cet4 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:39.425Z"
  },
  "uVWrtkDDrpc": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.435Z"
+  "error": "YouTube API GET captions/AUieDaZPYNBui-pE-tTwmaYHJv2lIYE2dk7kmEeT0Vyu9Hz7xJE 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:39.619Z"
  },
  "Q7r-Ae4gafc": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.481Z"
+  "error": "YouTube API GET captions/AUieDaaRsV5rTSSbj8QqBN8-VakQw9fTTxHY1PyXFMxdXkytTxQ 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:39.902Z"
  },
  "A73JdK54m8Q": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.538Z"
+  "error": "YouTube API GET captions/AUieDabSg2uKX1xFcOkurBoBES_DBnsd5gNHCpvKFZ8a_bHizsk 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:40.172Z"
  },
  "9vD2HkaZPjo": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.571Z"
+  "error": "YouTube API GET captions/AUieDaZi21_PKZ1D11LZCoykjsQ3P187lNzM3GbTe_Z6cEko0v8 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:40.334Z"
  },
  "f2YGaDKbVj4": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.607Z"
+  "error": "YouTube API GET captions/AUieDaawKgzp6cb2So1sGuUe4ww5BgkNq_p11P4mjHAKmbxAkqI 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:40.605Z"
  },
  "13LfEEsDvqA": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.654Z"
+  "error": "YouTube API GET captions/AUieDaYaAw28BghRr_yqQ6IUuhlNUyTSuxuNa1qP9qGQg7N1_MQ 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:40.798Z"
  },
  "u9TF4lfLuGA": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.699Z"
+  "error": "YouTube API GET captions/AUieDaZmX5ZzvLUHMSbZo85vTS0etVcihDWuCvok8hwF6NkmKK4 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:41.113Z"
  },
  "ieQ8t62zHc8": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.748Z"
+  "error": "YouTube API GET captions/AUieDaZ7k3yxh6q4zGIZYTBCGhZin5K-Os6wGB7TBg5efeYqS8Y 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:41.379Z"
  },
  "k6b2ipvsmOM": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.783Z"
+  "error": "YouTube API GET captions/AUieDaa44V8fcvqVeMeyBHWGcBn6mtAwcchRMbbwL4umzYcGAkw 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:41.653Z"
  },
  "uA7l0UjPw1Y": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.851Z"
+  "error": "YouTube API GET captions/AUieDaayakctqUbGG92IYV4fhNb-_qtJTfM9rzosAFZ1cZfOj1Q 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:41.916Z"
  },
  "DAdg2sz1LHg": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.899Z"
+  "error": "YouTube API GET captions/AUieDabQyip0iJHwUuMEeAAVX88bH4b_ilDhVCLnXyvSOe5HtTg 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:42.211Z"
  },
  "9R-gxY7rZ9g": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:55.958Z"
+  "error": "YouTube API GET captions/AUieDaZSUUwtDSZ9y4va-WXevkVC8AAyDi121casBi5JBmLh6-g 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:42.470Z"
  },
  "ZA6LtYAOwpA": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.006Z"
+  "error": "YouTube API GET captions/AUieDaY7GKNy_4BIwzZFtyr6-OEGfT8VnPJ_QEWzVdC-aMDNGO0 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:42.776Z"
  },
  "jAlk5nuOpEY": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.069Z"
+  "error": "YouTube API GET captions/AUieDaYJ2cG0R7iNQ-l8byIcykM365UVgIFMAPlNOztyzeTTAJs 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:43.096Z"
  },
  "MdlKejrqrE0": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.116Z"
+  "error": "YouTube API GET captions/AUieDabZdGbKdOC--nMPbhSLigmOhlJcNhVLu8mbT8vL0pWiOms 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:43.374Z"
  },
  "gXFZ5LrVdwg": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.224Z"
+  "error": "YouTube API GET captions/AUieDabgd-r1t0Yk8AdeEGM3jaX8GsL7UQUnaSBrUzX_kvK5 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:16:43.645Z"
  },
  "xcFSo-1RbtY": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.271Z"
+  "error": "YouTube API GET captions/AUieDaa2_3_FdV2ztivWwfBmR1QBzsmlMUg8BkVv42wl4ui3 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:16:43.919Z"
  },
  "1ebOOnI-7io": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.314Z"
+  "error": "YouTube API GET captions/AUieDaYxOWTYZzn0kGfil9-Rjl-kQK1fAhzCRtumugwv9qqlbTw 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:44.241Z"
  },
  "5vdhAMC1FGo": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.356Z"
+  "error": "YouTube API GET captions/AUieDaYPn6NVRP7kxjmkCvOJOY5s5a0pie4nCSOVyUm1bb8fF1o 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:44.469Z"
  },
  "Yh_9PNH_QeY": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.391Z"
+  "error": "YouTube API GET captions/AUieDabvZ_7VNd2k3_1lMB1Upq0URIch3uU-T6zk92G3Q9nqrSU 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:44.621Z"
  },
  "OzUr1LPGNEw": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.439Z"
+  "error": "YouTube API GET captions/AUieDaZiOFemHD5yvcE0VHRQnhcIR3PHPrygpQC3HF-7EaAB3KY 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:44.926Z"
  },
  "omBeWYZ53YU": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.471Z"
+  "error": "YouTube API GET captions/AUieDaY-lwFsbHlpk8lf3YjeXy9sQKXHM91F-5DcOikx9w_38xY 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:45.048Z"
  },
  "qAj7vAeKF-0": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.505Z"
+  "error": "YouTube API GET captions/AUieDaYClj-NXPDHBt5vhI5Bo_OZmgf1Y4ZCPkpQ8TT4vOLo 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:16:45.399Z"
  },
  "fTa24s0UJRE": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.555Z"
+  "error": "YouTube API GET captions/AUieDaYeIM3kbsnaXFkL_3VtME6fTVJ18Hs-V8brsbbbkT8m8YQ 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:45.600Z"
  },
  "msNy13pwSqo": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.601Z"
+  "error": "YouTube API GET captions/AUieDaa5dmSaV1Tr8mvWPskI2BK1W_MTM2LFh0s2xuyrwngjZQw 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:45.899Z"
  },
  "XhurHSLD_9M": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.653Z"
+  "error": "YouTube API GET captions/AUieDaZ3M3NdiZVUvXCn3roS2i4LqxZNC1osKhD78UFLqi7Q 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:16:46.225Z"
  },
  "ilVihA9WhRA": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.690Z"
+  "error": "YouTube API GET captions/AUieDaZ5gvtGZYrjtmIR6QWKXPjYdGTq1Uzb8BhmKLIYbma5iEM 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:46.463Z"
  },
  "YxnM3sj-WsE": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.722Z"
+  "error": "YouTube API GET captions/AUieDaaC-4DutW_61w2tFYaZPyoIiB6R2zCFGWf_GsNdm86QIq8 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:46.682Z"
  },
  "_CavEVQrUhk": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.754Z"
+  "error": "YouTube API GET captions/AUieDaaQBF6feh6lNQJWnOxjCvylvbpb5RlhU_Km-O8Wsg61Mc4 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:46.949Z"
  },
  "uPJFbzEeJLM": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.807Z"
+  "error": "YouTube API GET captions/AUieDaa4sJdpOLSXp3NZDjkBiDfGXLVKa47FQlP_rC7IId7sRoI 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:47.245Z"
  },
  "82_2KdyG8eY": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.870Z"
+  "error": "YouTube API GET captions/AUieDaYHZTZLCcPgqSaxLp7E_fIiGL7szn_1Odf_NtuLzB3clyE 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:47.525Z"
  },
  "DxYBnNNnXCM": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.916Z"
+  "error": "YouTube API GET captions/AUieDaa4fBgnfLkuwS-sAtyfikcEmAjTHQm5-nY6Hkh6Ss1eW8g 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:47.823Z"
  },
  "Nbk55apFBrA": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:56.962Z"
+  "error": "YouTube API GET captions/AUieDabCb7Rfdl1yu10_4htZxGg7UNRooxOuipZ4RiX6i2a5VKw 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:48.114Z"
  },
  "fKiZ8VXh6cg": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.012Z"
+  "error": "YouTube API GET captions/AUieDabJBX68CC6xsSUWcEB6Zek2v9SKGQ31q3vDbS_pbULH 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:16:48.390Z"
  },
  "Y1Kttn0SO04": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.047Z"
+  "error": "YouTube API GET captions/AUieDaZzgkDPKJDK7ui1aolRN_Ha60hXc-0xIBcjTKUK0HhF 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:16:48.671Z"
  },
  "KPPg-PUVu04": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.096Z"
+  "error": "YouTube API GET captions/AUieDaYPvYBGR2-0UiVzJUtFXU9tK_OijPkeIqBT9rq6EzfAOzg 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:48.962Z"
  },
  "nVnSjdH-jGQ": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.152Z"
+  "error": "YouTube API GET captions/AUieDaYOYkOLleE-siXjpjBAmVo5Gxw-QsICSpw3nB-MgpbB8zY 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:49.167Z"
  },
  "IMaANjUPDso": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.205Z"
+  "error": "YouTube API GET captions/AUieDaaL2V96Wipp8TFVhIr2jVncdo4WwQru0ek_8bl7Gy0HtUI 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:49.391Z"
  },
  "NtY3QFEFh4M": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.241Z"
+  "error": "YouTube API GET captions/AUieDaae6wnqA0IHwH6MboTjW2Mjh7AtP1dY4cAwjEVpC1LU 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:16:49.644Z"
  },
  "AS0j88Lqtt0": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.282Z"
+  "error": "YouTube API GET captions/AUieDaZgcGrejsIo1xcp9x8aKYlYk9b6a0t0JhFDMAeLFReAcok 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:49.854Z"
  },
  "w487hKTZ0R0": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.335Z"
+  "error": "YouTube API GET captions/AUieDabC0z4P9uKmH5q3FuEppBFfTML0wzimsB9woQ5pCnEfVHk 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:50.071Z"
  },
  "L-gI2-qFSSw": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.388Z"
+  "error": "YouTube API GET captions/AUieDabCeExjJ6y41mlFRaPfr6qauvGfcuB9Fu5Mk8aQ1C4V 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:16:50.310Z"
  },
  "y_7VP27d97M": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.434Z"
+  "error": "YouTube API GET captions/AUieDaYQ42Nq24T5EwvaXXWrIiOj2uFu5ML4l9NJa2mMNXNMX7I 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:50.543Z"
  },
  "iTd8qNY6l4Y": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.481Z"
+  "error": "YouTube API GET captions/AUieDab_m2caif_lfCQJ3-9bWeMsNcG_GDBWoOSTVJ4Rj5pC 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:16:50.817Z"
  },
  "yzkT8PH2Kyw": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.538Z"
+  "error": "YouTube API GET captions/AUieDaZU5XJsdoIEo_sw_-v5paqT2sblBnmMNuA00mwLWHx98xg 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:51.076Z"
  },
  "WXLX7CgmTls": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.586Z"
+  "error": "YouTube API GET captions/AUieDaZpvRoHjwzN57_gmhxamEbEFfx1wj_gnT0T5QYRYhpniI4 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:51.314Z"
  },
  "_5vl_Z0KWYo": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.628Z"
+  "error": "YouTube API GET captions/AUieDabX6dhVjmdSE1Z-iv4t5ZriwFwU9xXlM73fD-hnMNWoQvo 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:51.524Z"
  },
  "SM_nyrh-EIk": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.661Z"
+  "error": "YouTube API GET captions/AUieDabGo-cTRLL28bRz86eJZRvEWPh70C99b2YSSa2Ni4_ICtg 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:51.752Z"
  },
  "raEbVkTlb0E": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.700Z"
+  "error": "YouTube API GET captions/AUieDabU1u6lwXzN6hkEGCP1iYv4MAmW-imwolFyPsLqCYpY2Fc 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:52.002Z"
  },
  "JTZskmByaqc": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.730Z"
+  "error": "YouTube API GET captions/AUieDaYLeOFM5KtTL-RfaIF7og3qUm79YVCwZKUzv0FSFRD34Fc 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:52.255Z"
  },
  "0z2GkcJZIc0": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.767Z"
+  "error": "YouTube API GET captions/AUieDaYSzxHg0VrjqmohYuVnyNWP1eGUiiHgRALVxlFbxuJS0UA 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:52.494Z"
  },
  "RCinuRvB5F8": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.806Z"
+  "error": "YouTube API GET captions/AUieDaagqEGm3X_icvT-YIRCsF-KsAv2xjtEip7TPdwU_VE_jvU 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:52.737Z"
  },
  "Fs0WWt6WPok": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.837Z"
+  "error": "YouTube API GET captions/AUieDaYSmU7lvEl5Ksbcjh2Tn2QViAkoDlCXF6RFupzSC4Nejjs 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:52.987Z"
  },
  "syaF8587JF8": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.882Z"
+  "error": "YouTube API GET captions/AUieDaZbOHxO_zmnn_r1M2bA5qitewEt3YWYo9QYz9CbXB8w3iM 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:53.175Z"
  },
  "pG90pvEpfQM": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.914Z"
+  "error": "YouTube API GET captions/AUieDaaGNqtb1COOTgRI0pWD6U0tlC3A905pZl8EhRqWcFPdBpw 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:53.450Z"
  },
  "KajVxgA3lbQ": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.949Z"
+  "error": "YouTube API GET captions/AUieDaZvhsPSAF1qecyE5Amy00do76u3boaeiwjY6X9HEapubdg 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:53.692Z"
  },
  "MoJg8Lvd3x8": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:57.982Z"
+  "error": "YouTube API GET captions/AUieDaYEuSgT4rhLbOeb6iTCm1whiloDLR1v3ywfZVSi6h1zTC4 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:53.996Z"
  },
  "6Gx-KrqIk8s": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.025Z"
+  "error": "YouTube API GET captions/AUieDabO2wjHv2pfF1bWuu-yXEzt7YubIvjhcMNnPSZK-ZogBHU 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:54.263Z"
  },
  "R7dPVjow0A8": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.068Z"
+  "error": "YouTube API GET captions/AUieDaZLoFQMVFSs4HP4uYcB2GjEMtkgUe9V4Fghj_6fjhtLm7E 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:54.416Z"
  },
  "vsnnivak8CA": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.113Z"
+  "error": "YouTube API GET captions/AUieDaYvmj1bWuVUPjN2G1Vphct6Z_15DloyHCWZYX8OUaC1now 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:54.691Z"
  },
  "5tPmMeZHwSc": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.147Z"
+  "error": "YouTube API GET captions/AUieDaZrCxNgu_i7qHeNabs7k20dm4WPU5l16qyI1f8RW-QOhCc 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:54.908Z"
  },
  "2QDf8-48dPM": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.184Z"
+  "error": "YouTube API GET captions/AUieDaZFjkneVKqh80lIO93dlxYSu7bm0eLlgBTHh2y-rutDj2U 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:55.055Z"
  },
  "mY_P4ocZCmk": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.217Z"
+  "error": "YouTube API GET captions/AUieDaZH7S4_ZUy76oW-rzC_PpLbjo9kDBTgelMu5fZuWHVVMio 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:55.323Z"
  },
  "kIVtbI7hCKQ": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.281Z"
+  "error": "YouTube API GET captions/AUieDaY5Bc0xDZlIfPOmLPP_VQiM5bcGzGV-Vcx2DMPTvJfZB_k 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:55.555Z"
  },
  "ELd_TN6QH_o": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.371Z"
+  "error": "YouTube API GET captions/AUieDaZ0asckYcrUoYJlMGEGaJPxDvPcoFIikhKM87qM7SB_Tr0 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:55.764Z"
  },
  "JjKvDPAG29g": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.403Z"
+  "error": "YouTube API GET captions/AUieDaYCTlm8u9t59OcTTzx8uFdr94-0OmXSaYPyyrqvljvIBqs 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:55.967Z"
  },
  "ZdgTgIRsf94": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.438Z"
+  "error": "YouTube API GET captions/AUieDabLid65SbXjTCkVOWWUWg6pgUFPWSWOkUgHrn_3BBpK-c4 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:56.168Z"
  },
  "2esxR2r_a8w": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.473Z"
+  "error": "YouTube API GET captions/AUieDabQT0vx00yq7cbdxoFHFGrpf_lQw7HlmqBQtkWMt2M_M1c 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:56.428Z"
  },
  "uRWT4p31HPI": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.508Z"
+  "error": "YouTube API GET captions/AUieDabikDodIEzV_yn1iRK8nngCbQsju97sSI0M0l9TZ35pPsU 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:56.610Z"
  },
  "3dAM3ySiQ70": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.540Z"
+  "error": "YouTube API GET captions/AUieDaYuWfZTKCjOopxTDo5UhiC0aAIzF1inK1fGpDzXbG-QyCo 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:56.845Z"
  },
  "7KHW1ATiSCw": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.573Z"
+  "error": "YouTube API GET captions/AUieDaZ5aPgrHPqcGSiIj2ioltkPOnMGrN698CAzvwvPSRtkHbc 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:56.962Z"
  },
  "IBAwrib2qrI": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.605Z"
+  "error": "YouTube API GET captions/AUieDaZhmSJogdIcPm-xfFsuZOeWz2LQlqLryrk-euEc9T62K0M 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:57.161Z"
  },
  "QyHkubf-zo0": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.642Z"
+  "error": "YouTube API GET captions/AUieDaZFaEl5Vi3HoEoeW1UAC7ouet74VNXLpPuQGo2BQ0JnDOY 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:57.416Z"
  },
  "0-kcQBqgd3Q": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.687Z"
+  "error": "YouTube API GET captions/AUieDaZ1K_tcJKMvRKqg7r5jfo9WJcCGAuxTJDurYAWNZc7_7ig 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:57.558Z"
  },
  "V7IZxKEeYbM": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.721Z"
+  "error": "YouTube API GET captions/AUieDaYgJz2bI478m04oBB4mICQmsXM6s8jZ4qA_N6uO_cckfBk 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:57.885Z"
  },
  "WkuuUQPQpho": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.767Z"
+  "error": "YouTube API GET captions/AUieDaaIrYUYzXB34E5cA8Gt_Kq-wwTBt5oU1dFd00bAFSKy 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:16:58.119Z"
  },
  "AjgsNZ3isvA": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.801Z"
+  "error": "YouTube API GET captions/AUieDaYmuDhW2eF-pWen4Q1y_WwWOlzL8jxZatE7SKHf8k6-uW8 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:58.345Z"
  },
  "W68UcgbM2L8": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.836Z"
+  "error": "YouTube API GET captions/AUieDaY26VSv3bauJb2A0_5NlHb8ppYnqULoIi0fjcXDcROU1T8 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:58.542Z"
  },
  "pmZFFaNWSAw": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.903Z"
+  "error": "YouTube API GET captions/AUieDaZM7yTgvJYg2KP3YEC96z4wU2ow8nkWFcTrqRahkd5v 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:16:58.788Z"
  },
  "FMBz_zQ_D7Y": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.937Z"
+  "error": "YouTube API GET captions/AUieDaak7utSyWRyyHUpbNQo-RVmLrDGvljqyrAK5x2dQrjAeDE 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:59.077Z"
  },
  "6sovdH7xjfA": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:58.971Z"
+  "error": "YouTube API GET captions/AUieDaaZ1uOQY88KGKAZUrIef1e9_3cuI3gaSgITq5peT1zIjBk 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:59.212Z"
  },
  "R21EDt8F-Ug": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.036Z"
+  "error": "YouTube API GET captions/AUieDaYud4EgLY_zf4ZhQ2smc2RnCmAnzLGL7mdyIBj679kT9VY 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:16:59.726Z"
  },
  "YEqsz-SVrUY": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.086Z"
+  "error": "YouTube API GET captions/AUieDaYiM14dlQSGhUUcV5EVjjsTiuB7e85KzxbppFVeeqCHFI8 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:00.048Z"
  },
  "I4BANcCh9PY": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.141Z"
+  "error": "YouTube API GET captions/AUieDabgGibXuQK0R_z1qPTzDu05Skt3sZnhckjE6yDIISQyWaU 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:00.234Z"
  },
  "htiJQpdgcxE": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.173Z"
+  "error": "YouTube API GET captions/AUieDaZNpMxO5MienmnxlzNvmfPhrT8fYVQRdGe2WfgiDLPpxYw 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:00.536Z"
  },
  "8nJvnZf3TtU": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.206Z"
+  "error": "YouTube API GET captions/AUieDabDtA3hiGM46Kpce2HRIvRNWOOq0SvZEm5-lzwVPvMKeyE 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:00.756Z"
  },
  "T3g-BT0KSEg": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.239Z"
+  "error": "YouTube API GET captions/AUieDaaGvjmM1Q2eg1Vcri2W0PrlA_2Gto7veuh7ASr01ssYs0Q 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:00.925Z"
  },
  "g2k-Dskx2nA": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.271Z"
+  "error": "YouTube API GET captions/AUieDaaLnuTQQHKk4ctFfjmt0GIZ3dhGVT9wQ7wGjMrgm5q7uWc 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:01.109Z"
  },
  "8hmyeC1yjIk": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.324Z"
+  "error": "YouTube API GET captions/AUieDaZ6agC1fDr85tJOR_02n3C5cYpaSr6oeYJOoVZLIq0NOSg 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:01.323Z"
  },
  "O5EOHY5XWEc": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.402Z"
+  "error": "YouTube API GET captions/AUieDaai6H1FmQG7aCUujouAqRQvsyZKlCp_GaAmSsei_EtQ_Rs 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:01.596Z"
  },
  "5THgJvCHiDk": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.438Z"
+  "error": "YouTube API GET captions/AUieDaYYUQ5SYXjZ5GNoCWD9acpOmGL3RqJnbfVpwMf80om2R1c 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:01.851Z"
  },
  "fOPVdWZjiEs": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.495Z"
+  "error": "YouTube API GET captions/AUieDaaUqEPs8nEViGjB_svzTu92vqp7leLM7xKaIh-280dA4ig 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:02.112Z"
  },
  "YCe2Ot-H6dU": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.528Z"
+  "error": "YouTube API GET captions/AUieDabJwdYhpVoWNSSeuD07qfjtJtFNaj043mIBiu6oOyYtjoo 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:02.325Z"
  },
  "3Or7kqdB1rY": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.572Z"
+  "error": "YouTube API GET captions/AUieDaaeoQlGnbyBKwe2SZMGVsvRNYY60OyfnCkZpvVdOzlo8JQ 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:02.551Z"
  },
  "vWkW__9viBw": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.618Z"
+  "error": "YouTube API GET captions/AUieDaahLVJQvfLMiLQOwzxY3kiGTE8mZuXnHru1C6Sr1KfOHuI 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:02.713Z"
  },
  "p2OkVahLT38": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.666Z"
+  "error": "YouTube API GET captions/AUieDaZIAqpl3sRBqhmvDqdS9frLR1DpP1BjeN_G-1shpRjKfXA 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:02.923Z"
  },
  "FzewNGv9HTc": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.699Z"
+  "error": "YouTube API GET captions/AUieDab50cstwfUd4Ee4SckjUsgXyRyVBHD3mFk7DNmH9F1ULJo 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:03.173Z"
  },
  "vP9YSlxYKG8": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.759Z"
+  "error": "YouTube API GET captions/AUieDab6-s0vdrYT8sYjhD06HMxMzKnsURl2r14t5DOIeWEbi8o 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:03.353Z"
  },
  "KeFEHlhNBCg": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.792Z"
+  "error": "YouTube API GET captions/AUieDaZJ1EURK_W9uLopTWf4oLhDqdrGrTrHqF4uMiSN1RcbMLA 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:03.535Z"
  },
  "hLSU5gFZuoE": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.832Z"
+  "error": "YouTube API GET captions/AUieDaa76NPAWmn9YPpzDs2gxI0UHXbZPQ4aO0rtQ95waRRk6LY 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:03.834Z"
  },
  "DqW7sxXwIU0": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.867Z"
+  "error": "YouTube API GET captions/AUieDaabcwW2ITKxV1A6eUIm1emK9PaKRyJxeta_G8-s2f1hCIU 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:04.078Z"
  },
  "UNgWKjqIkxM": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.900Z"
+  "error": "YouTube API GET captions/AUieDaZoJeHjHyHP1V1utUATCFNuF8x3u6YK475yYeaCZQy0Hdc 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:04.298Z"
  },
  "5GGLIBtJbmw": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.936Z"
+  "error": "YouTube API GET captions/AUieDaZt-tqEQ8UAOFc7kqRYUcCSHd1Afy6vmTLPXQ_xDAIva5g 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:04.534Z"
  },
  "5KILUzraEGQ": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:05:59.975Z"
+  "error": "YouTube API GET captions/AUieDaZ11l6KYeZUA_bKDPrXCdC4yto2ySSjishpfcjxv8nHDDI 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:04.795Z"
  },
  "qroezh7ikKs": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.007Z"
+  "error": "YouTube API GET captions/AUieDabW89kB9HL0nz16UMTNHQW6LdM9BNNbNYsnW3kU89uPBPE 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:05.033Z"
  },
  "eeckAdiZcOQ": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.040Z"
+  "error": "YouTube API GET captions/AUieDabiyF0POkJzZ-UUe5UROP35q-oMC-v_OnRv9ngOwjciNVQ 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:05.168Z"
  },
  "SjYnb6oDCMM": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.074Z"
+  "error": "YouTube API GET captions/AUieDaYuM2dBcnV6bPUkOqtKdHxVGEQzPrd5R0xVVoU45PXK9FE 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:05.329Z"
  },
  "R1emRTuCg1Q": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.142Z"
+  "error": "YouTube API GET captions/AUieDabftFYZ4yHAvGiQjmJHZ908X7Ci4fioXke85Nw2vgKl8qA 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:05.478Z"
  },
  "7V0DQRJ_KQ0": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.178Z"
+  "error": "YouTube API GET captions/AUieDaY8TTKSMZvbYc4l5auJRW6a_Ra-Vg3iSt_LxXt_DnXqwpU 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:05.701Z"
  },
  "uyTR05tYh5Q": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.212Z"
+  "error": "YouTube API GET captions/AUieDaZmC0qXl6ob0oPIL2Lod4ShYV1fwrEWie9YtL7YhK96DGE 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:05.802Z"
  },
  "yOAmO7_jxFA": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.246Z"
+  "error": "YouTube API GET captions/AUieDaaSERzWuRi9OWfeUD9ZPRo_0vQ8JVPyKcqrrGCwAMkmw3I 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:05.956Z"
  },
  "6Uu6RKdu_pE": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.286Z"
+  "error": "YouTube API GET captions/AUieDaafp1fd9Kj6bMxGdNJj-hk-j2bQOwt1Y1IyVPUwC7RJIA8 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:06.100Z"
  },
  "jG9VOXqIH2Y": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.339Z"
+  "error": "YouTube API GET captions/AUieDaaLVY1CQF7HNUau2KoFFfn2AdQPP26jIKCU8-SY99vKT5g 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:06.248Z"
  },
  "8reEWiKNpfU": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.372Z"
+  "error": "YouTube API GET captions/AUieDaZKuy6slH-UbZkqmGJM7mtkUo6QE0RUR_RwwvxWESsPioY 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:06.482Z"
  },
  "l_9mPeGBrKI": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.410Z"
+  "error": "YouTube API GET captions/AUieDaZAm-F2T1Vx1MoxYRltv0-jVbaWghr2GD2bsPoC3zNrAS4 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:06.717Z"
  },
  "kWTD1m9swgI": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.444Z"
+  "error": "YouTube API GET captions/AUieDaaZkl8bBE8JFxBCG_UTmx32H3McnDHU1b9-jdSRR0oQLMM 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:06.916Z"
  },
  "qQgRQulwQNM": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.506Z"
+  "error": "YouTube API GET captions/AUieDaamsgpTxJExXtIvizthTdzaoL2rvGYCuT1AxHdkaESGcnc 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:07.074Z"
  },
  "dVfuR32azic": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.541Z"
+  "error": "YouTube API GET captions/AUieDaZ-xXgHhdIwJt2PF91wZGU3xicgQ06fBsarr5aoAbi5rlc 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:07.341Z"
  },
  "682ZQlhu0Oo": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.573Z"
+  "error": "YouTube API GET captions/AUieDab_oiU151aHhMmfJ7ikDwjHI_JVfkvub-T6tDbRrrIvIwQ 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:07.617Z"
  },
  "Fc27USNkK1Q": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.609Z"
+  "error": "YouTube API GET captions/AUieDabAOJ3Q3q-bbLA4-XPfWVmI2Oi2phM7DFbdSx4ApBSkLPI 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:07.781Z"
  },
  "uPgJ2n9TsuM": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.652Z"
+  "error": "YouTube API GET captions/AUieDaYyMHH1ZPOHqnB3Tq6IZrbl9smPuV_3N5OU1d_I2xcWQSc 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:07.964Z"
  },
  "0PfeeVIMln4": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.683Z"
+  "error": "YouTube API GET captions/AUieDaYo3v4i2-gLLJW-b7ZkqZyJdvfpU32M6f2lNfoFO-2iaPE 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:08.174Z"
  },
  "4Dqa9y5AC68": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.724Z"
+  "error": "YouTube API GET captions/AUieDaaigrJ6jwKSdK_swBFrukNoTgn1GfTJdOnRBZuSy8ZEqLs 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:08.462Z"
  },
  "pSDSpd2Kn2M": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.771Z"
+  "error": "YouTube API GET captions/AUieDaZuKl2SWAi7yAcnFkn1JmOraxF6S0sxMZs4uI592mrrEPI 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:08.610Z"
  },
  "x5ewtC2jrus": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.815Z"
+  "error": "YouTube API GET captions/AUieDaZZgsIBXdPy7oQ0CNBjbiv6B6quaL0n6XUiSAmiUz1JY48 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:08.790Z"
  },
  "yQQF8sv-Cyc": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.851Z"
+  "error": "YouTube API GET captions/AUieDaay3tomcEWqYB73W9t7hOgK623Xr9D-r_2VcvDGgZfJ 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:17:09.000Z"
  },
  "_p2cqbuLJX8": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.884Z"
+  "error": "YouTube API GET captions/AUieDabQQaRQ6iDTsvP5fZOjb8KYPixi-7rBDdl6DEOOKAQvn90 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:09.238Z"
  },
  "4hbMwTA3FU8": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.916Z"
+  "error": "YouTube API GET captions/AUieDaaOCcYd8VwWrKtQtBf6Zht89oDfrdK_trSE2dViVOR2v-Q 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:09.386Z"
  },
  "ViZNXNu4-s0": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.949Z"
+  "error": "YouTube API GET captions/AUieDaYK7jIbrZZ4Lyim0MS1rICPr_tmzTlNZGYllS5BLLB7S9I 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:09.568Z"
  },
  "uGAWsbHKY5g": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:00.984Z"
+  "error": "YouTube API GET captions/AUieDaYb4_gQ6UpfKmO8FP5Kj1FECN7bqqwbWyEQ5ebPn6eoVBA 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:09.757Z"
  },
  "ZIHDxPaZUIU": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.021Z"
+  "error": "YouTube API GET captions/AUieDaa7DbX_0VIo524ozM8jPDx1WF2KcX2DtgsmPByRbmLRY_g 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:09.904Z"
  },
  "EQryZyWTHbg": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.068Z"
+  "error": "YouTube API GET captions/AUieDaYZwAbMMTWkK81j3pfs793J8kbo2azESO-PT1XxvSLWF10 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:10.054Z"
  },
  "fmOds1B01qk": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.104Z"
+  "error": "YouTube API GET captions/AUieDaY9Z-hXU7BF3o_1gT3hfZWV2ecrYbFannTUpVSn_TQmdcg 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:10.242Z"
  },
  "PjVJ25n1oCg": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.137Z"
+  "error": "YouTube API GET captions/AUieDabqYebI4K8LiacqnmqNkkKKijV6F-dkdUGa1RTbSQZX9eQ 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:10.377Z"
  },
  "ySE5MtX3sEo": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.171Z"
+  "error": "YouTube API GET captions/AUieDaYb4dx4iCmjiKpncGzjV5EFIGO8hwuIOZ9PuyKX45e0EtU 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:10.570Z"
  },
  "GvVi0yyx58M": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.203Z"
+  "error": "YouTube API GET captions/AUieDaa2yoBibJ7Avr-UIk-vWCbko96oLcTkoIdUNN5dH7RNqUo 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:10.786Z"
  },
  "4TT0q8ztwRI": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.238Z"
+  "error": "YouTube API GET captions/AUieDabLAYG4bIP0kYjntKtwsRFRpIaUZ-vAOxJL9UyBQ0dlF_g 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:10.983Z"
  },
  "KeCnBVsra30": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.270Z"
+  "error": "YouTube API GET captions/AUieDaZ67VLoiTcarFdvwjcuuWgmw80lsqpso9N4HR0qJ171ipw 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:11.132Z"
  },
  "SL33S8nAjzQ": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.303Z"
+  "error": "YouTube API GET captions/AUieDaZHqvPtK5bi1NzwK9zp3OJKIDaJ_QUC8DQuiQkbXBIW-1o 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:11.295Z"
  },
  "2G10EZBuj10": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.334Z"
+  "error": "YouTube API GET captions/AUieDabU9Z2ElolINFN0uVc80CUyAxCJSa_ZegUbXvj8ESA9Dd0 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:11.511Z"
  },
  "5iVuS3kkpzw": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.369Z"
+  "error": "YouTube API GET captions/AUieDabFEBkpZsmLSpL7w6aH9mYNbRASz6XRxLoR2etdD-WCS7w 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:11.711Z"
  },
  "Nc52iKBtGJQ": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.401Z"
+  "error": "YouTube API GET captions/AUieDaa6mR-mlorAHLOfqy5io6Tvr0fK78FxcHVc4NAkal9ulu4 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:11.933Z"
  },
  "AqFicHDmBHo": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.435Z"
+  "error": "YouTube API GET captions/AUieDabGAnJcTqO4pffNGmaz9Adp4kBUrVLYJZ1Lho4fC_cYIq0 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:12.056Z"
  },
  "p7A8gjniBr0": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.467Z"
+  "error": "YouTube API GET captions/AUieDabm45ufUExl1ngpBEnWBbw_6L1EH_ouaYUtTKk38CdK4A8 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:12.256Z"
  },
  "tOGeq3RfLxA": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.500Z"
+  "error": "YouTube API GET captions/AUieDaZMGdBF_EIC0aPJcwyVi_WksoM_0fgAS4vE2E5sZ8NcMl0 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:12.410Z"
  },
  "CN_rpeYLKKY": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.538Z"
+  "error": "YouTube API GET captions/AUieDaYKy6lH1UX92U3oWWMY6OxK4gfjSt2wEBZYl-Sw5YSRuYc 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:12.606Z"
  },
  "EpkYEiiZwm8": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.574Z"
+  "error": "YouTube API GET captions/AUieDabAElr7Z_xkAqGi1IwO5Ruy2-wXR0KMOjbdTMceEhdt 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
+  "checkedAt": "2026-12-21T09:17:12.813Z"
  },
  "qcubaM-uANw": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.613Z"
+  "error": "YouTube API GET captions/AUieDaZtXaRaOguABcFUqZ_a9xU5nzKXWETlnP-cGBqQdmRMF3s 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:12.974Z"
  },
  "KPGmb7IH50A": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.645Z"
+  "error": "YouTube API GET captions/AUieDaZQsFyeSJM7kgoLkd1o2bbOYXl4T47EgibMQlVGLkijU7I 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:13.138Z"
  },
  "p3fAQmh3FyI": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.679Z"
+  "error": "YouTube API GET captions/AUieDaaCFoi7JEQoUX61A7FnbAAKpdYDzESklcL6Z3qVYh0fYTM 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:13.282Z"
  },
  "8qDSxaddALo": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.715Z"
+  "error": "YouTube API GET captions/AUieDaY0bsvvOpU-JMcT4FAHcsdb1xeQZ6Z_nxcl_2jaCfSszoo 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:13.448Z"
  },
  "NIF3n1_yTBE": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.749Z"
+  "error": "YouTube API GET captions/AUieDaZI-rLfBu3dGDCRBWHW6MogrcuF-SI3WlFXe2jokF3DPJ4 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:13.647Z"
  },
  "m1JUH-ZZ4fs": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.780Z"
+  "error": "YouTube API GET captions/AUieDaaIt41gaWvFzWzrO0JrqBa2uW77AnxIekZEjyrQn_Yewv8 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:13.797Z"
  },
  "Pi9xDaeVZLo": {
   "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.815Z"
+  "error": "YouTube API GET captions/AUieDaZhXcyEZycKsgfvqeJbLMpngb73Dbm2bFMchJaDYAqHl5Y 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
+  "checkedAt": "2026-12-21T09:17:13.983Z"
  },
  "uGlLXrGlOw4": {
-  "state": "error",
-  "error": "OAuth token refresh failed: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
-  "checkedAt": "2026-12-21T09:06:01.870Z"
+  "state": "no-captions",
+  "checkedAt": "2026-12-21T09:17:14.114Z"
  }
 }
