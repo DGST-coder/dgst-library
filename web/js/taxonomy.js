@@ -81,6 +81,7 @@
     { id: 'workscontract', label: 'Works Contract', rx: ['works? contract'] },
     { id: 'supply', label: 'Supply and Levy', rx: ['composite and mixed supply', 'scope of supply', 'section 7\\b', 'section 9\\b', 'job work'] },
     { id: 'events', label: 'DGST Events and Conferences', rx: ['mega conference', 'mega gst conference', 'th session', 'opening remarks', 'tribute', 'flood relief'] },
+    { id: 'invitations', label: 'Invitations to DGST Events', rx: ['invitation', 'opportunity to speak', 'mega (gst )?conference (january )?2027', 'book (your )?seats? (now|today)'] },
     { id: 'appreciation', label: 'Voices of Appreciation', rx: ['appreciation by', 'message by', 'recogni[sz]ed by', 'chief guest', 'felicitat\\w*'] },
     { id: 'ai', label: 'Artificial Intelligence', rx: ['§ai'] },
     { id: 'profdev', label: 'Professional Development', rx: ['professional success', 'career', 'techniques of learning', 'ways to read law', 'learning the law', 'younger minds', 'role of a teacher', 'wisdom from', 'knowledge can do wonders', 'read law'] },

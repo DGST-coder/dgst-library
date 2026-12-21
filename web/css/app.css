@@ -437,3 +437,7 @@ body.home .top{display:none}
 .hart.photo img{object-position:55% 30%}
 .logo{background:#fff}
 @media (max-width:900px){.hart.photo{min-height:380px}.hart.photo img{object-position:50% 25%}}
+/* v6: one-line menu on desktop too (scrolls sideways if the window is narrow) */
+.nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap}

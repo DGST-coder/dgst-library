@@ -124,6 +124,9 @@ export function classifyVideo({ title, description, playlists = [], transcriptTe
   // Standing rule (DGST, 21 Dec 2026): counsel, judges and other participants in a Moot Tribunal
   // are not "speakers". A Moot Tribunal video is listed only under the Moot Tribunal subject, with no
   // speaker. Mixed live sessions (a moot plus lectures) keep their lecture speakers.
+  // Invitations and event promos are kept apart from event recordings and lectures.
+  if (categories.some(c => c.id === 'invitations')) for (let i = categories.length - 1; i >= 0; i--)
+    if (categories[i].id !== 'invitations') categories.splice(i, 1);
   // Appeal hearings from the "GST Moot Tribunal" playlist, or titled "GST Appeal: …", are moot hearings.
   if ((playlists.some(p => /moot/i.test(p)) || /^\s*gst appeal\s*:/i.test(title)) && !categories.some(c => c.id === 'moot'))
     categories.push({ id: 'moot', coverage: 'main', rule: 'moot playlist / appeal hearing' });

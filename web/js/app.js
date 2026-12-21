@@ -115,7 +115,7 @@
     for (const v of LIB.videos) for (const c of v.categories) m[c.id] = (m[c.id] || 0) + 1;
     return m;
   }
-  const FEAT = [['', 'All'], ['itc', 'ITC'], ['judgments', 'Judgments'], ['notices', 'Notices'], ['ibc', 'IBC'], ['rcm', 'RCM'], ['moot', 'MOOT'], ['labour', 'Labour Codes'], ['workscontract', 'Works Contract'], ['events', 'DGST Events'], ['appreciation', 'Voices of Appreciation'], ['limitation', 'Condonation & Limitation']];
+  const FEAT = [['', 'All'], ['itc', 'ITC'], ['judgments', 'Judgments'], ['notices', 'Notices'], ['ibc', 'IBC'], ['rcm', 'RCM'], ['moot', 'MOOT'], ['labour', 'Labour Codes'], ['workscontract', 'Works Contract'], ['events', 'DGST Events'], ['invitations', 'Invitations'], ['appreciation', 'Voices of Appreciation'], ['limitation', 'Condonation & Limitation']];
   function fcard(v) {
     const top = (S.ctxCat && v.categories.find(c => c.id === S.ctxCat)) || v.categories.find(c => c.coverage === 'main') || v.categories[0];
     const sp = v.speakers.length ? ' · ' + v.speakers.map(x => esc(spkName(x.id))).join(', ') : '';
@@ -134,7 +134,16 @@
     }));
   }
   function byLatest(list) { return [...list].sort((a, b) => b.publishDate.localeCompare(a.publishDate)); }
-  function featList(cat) { return byLatest(LIB.videos.filter(v => v.type !== 'short' && (!cat || v.categories.some(c => c.id === cat)))); }
+  // A "lecture" is a teaching session. Moot hearings, invitations, appreciation messages and pure
+  // event clips (tributes, opening remarks, visits) have their own tabs and are not mixed in here.
+  const NOT_LECTURE = ['moot', 'invitations', 'appreciation'];
+  function isLecture(v) {
+    // Full-day LIVE study sessions that include a moot alongside talks stay in Lectures.
+    if (v.categories.some(c => NOT_LECTURE.includes(c.id)) && !(/\blive\b/i.test(v.title) && !v.categories.some(c => c.id === 'invitations'))) return false;
+    const subj = v.categories.filter(c => c.id !== 'svsir');
+    return !(subj.length && subj.every(c => c.id === 'events'));
+  }
+  function featList(cat) { return byLatest(LIB.videos.filter(v => v.type !== 'short' && (NOT_LECTURE.includes(cat) || cat === 'events' ? true : isLecture(v)) && (!cat || v.categories.some(c => c.id === cat)))); }
   function viewHome() {
     setNav('');
     const vids = LIB.videos;
@@ -163,7 +172,7 @@
           </div>
           ${art}
         </div>
-        <nav class="hnav" aria-label="Library sections"><a href="#topics">Subjects</a><a href="#lectures">Lectures</a><a href="#topic-moot">Moot Tribunals</a><a href="#topic-labour">Labour Codes</a><a href="#topic-workscontract">Works Contract</a><a href="#topic-events">DGST Events</a><a href="#topic-appreciation">Voices of Appreciation</a><a href="#speakers">Speakers</a><a href="#mine">My library</a><a href="#help">How to use</a></nav>
+        <nav class="hnav" aria-label="Library sections"><a href="#topics">Subjects</a><a href="#lectures">Lectures</a><a href="#topic-moot">Moot Tribunal</a><a href="#topic-labour">Labour Codes</a><a href="#topic-workscontract">Works Contract</a><a href="#topic-events">Events</a><a href="#topic-invitations">Invitations</a><a href="#topic-appreciation">Appreciation</a><a href="#speakers">Speakers</a><a href="#mine">My library</a><a href="#help">How to use</a></nav>
       </section>
       <section class="featured">
         <div class="fhead"><div><p class="eyebrow">Keep learning</p><h2>Featured lectures</h2><p class="note">The latest sessions from the DGST archive.</p></div><a class="fopen" href="#lectures">Open full library</a></div>
@@ -195,12 +204,12 @@
   function viewLectures() {
     setNav('#lectures');
     let cat = '', type = 'all';
-    main.innerHTML = '<section class="featured"><div class="fhead"><div><p class="eyebrow">Library</p><h2>All lectures</h2><p class="note">Every DGST lecture, live session and Short, newest first.</p></div></div>' +
-      '<div class="fchips" id="lchips">' + FEAT.map(([id, l]) => '<button data-f="' + id + '"' + (id === '' ? ' class="on"' : '') + '>' + l + '</button>').join('') + '</div>' +
+    main.innerHTML = '<section class="featured"><div class="fhead"><div><p class="eyebrow">Library</p><h2>All lectures</h2><p class="note">DGST teaching lectures, live study sessions and lecture Shorts, newest first. Moot Tribunal hearings, invitations, events and appreciation messages have their own tabs.</p></div></div>' +
+      '<div class="fchips" id="lchips">' + FEAT.filter(([id]) => !NOT_LECTURE.includes(id) && id !== 'events').map(([id, l]) => '<button data-f="' + id + '"' + (id === '' ? ' class="on"' : '') + '>' + l + '</button>').join('') + '</div>' +
       '<div class="fchips" id="ltype">' + [['all', 'All types'], ['video', 'Lectures'], ['live', 'Live sessions'], ['short', 'Shorts']].map(([k, l]) => '<button data-t="' + k + '"' + (k === 'all' ? ' class="on"' : '') + '>' + l + '</button>').join('') + '</div>' +
       '<p class="note" id="lcount"></p><div class="fgrid" id="lgrid"></div></section>';
     const draw = () => {
-      const list = byLatest(LIB.videos.filter(v => (type === 'all' || v.type === type) && (!cat || v.categories.some(c => c.id === cat))));
+      const list = byLatest(LIB.videos.filter(v => isLecture(v) && (type === 'all' || v.type === type) && (!cat || v.categories.some(c => c.id === cat))));
       S.ctxCat = cat; $('#lcount').textContent = list.length + ' videos';
       $('#lgrid').innerHTML = list.map(fcard).join('');
       bindSave($('#lgrid'));

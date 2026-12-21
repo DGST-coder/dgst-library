@@ -141,5 +141,10 @@
     "addCategories": [
       "judgments"
     ]
+  },
+  "nVnSjdH-jGQ": {
+    "removeCategories": [
+      "events"
+    ]
   }
 }
