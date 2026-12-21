@@ -52,7 +52,7 @@
   async function load() {
     if (window.DGST_DATA) { LIB = DGST_DATA.library; ENR = DGST_DATA.enrichment || {}; }
     else {
-      const [l, e] = await Promise.all([fetch('data/library.json').then(r => r.json()), fetch('data/enrichment.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
+      const [l, e] = await Promise.all([fetch('data/library.json', { cache: 'no-cache' }).then(r => r.json()), fetch('data/enrichment.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
       LIB = l; ENR = e;
     }
     byId = new Map(LIB.videos.map(v => [v.id, v]));
