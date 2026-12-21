@@ -27,6 +27,24 @@ if (fs.existsSync(enrDir)) for (const f of fs.readdirSync(enrDir).filter(f => f.
   if (e.status !== 'rejected') enrichment[e.videoId] = e;
 }
 
+// Chapters written by DGST in the YouTube description ("CA X – 00:00 to 17:18", "12:30 Topic").
+// Taken exactly as written; nothing is guessed. Needs at least two timestamps.
+function descChapters(desc) {
+  const toSec = t => t.split(':').map(Number).reduce((a, b) => a * 60 + b, 0);
+  const lines = String(desc || '').split(/\n/).map(x => x.trim()).filter(Boolean);
+  const out = []; let recent = [];
+  for (const line of lines) {
+    const m = line.match(/(?:^|[^\d:])((?:\d{1,2}:)?\d{1,2}:\d{2})(?![\d:])/);
+    if (!m || /^\s*(am|pm)\b/i.test(line.slice(m.index + m[0].length))) { recent.push(line); continue; }
+    let title = line.replace(/(?:\d{1,2}:)?\d{1,2}:\d{2}/g, ' ').replace(/\b(to|from|timing|time)\b\s*:?/gi, ' ').replace(/[–—\-|:()]+\s*$/g, '').replace(/^\s*[–—\-|:()]+/, '').replace(/\s{2,}/g, ' ').trim().replace(/[–—\-:]$/, '').trim();
+    if (title.length < 3) { const r = recent.slice(-3); title = (r.find(x => /^topic\s*:/i.test(x)) || r[r.length - 1] || '').replace(/^(topic|session)\s*:\s*/i, ''); }
+    if (title) out.push({ t: toSec(m[1]), title: title.slice(0, 140) });
+    recent = [];
+  }
+  out.sort((a, b) => a.t - b.t);
+  return out.length >= 2 ? out : [];
+}
+
 const videos = raw.map(v => {
   const trFile = path.join(root, 'data', 'transcripts', v.id + '.json');
   let tr = null;
@@ -55,7 +73,8 @@ const videos = raw.map(v => {
       transcript: tr ? { source: tr.source, lang: tr.lang, importedAt: tr.importedAt } : null,
       enrichment: enrichment[v.id] ? enrichment[v.id].status : 'not generated'
     },
-    segmentCount: tr ? tr.segments.length : 0
+    segmentCount: tr ? tr.segments.length : 0,
+    descChapters: descChapters(v.description)
   };
 });
 

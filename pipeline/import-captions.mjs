@@ -52,7 +52,9 @@ if (opt('from-folder')) {
 const rank = t => (t.snippet.trackKind === 'standard' ? 0 : 10) + (/^en/.test(t.snippet.language) ? 0 : 1);
 const limit = Number(opt('limit', 30));
 let done = 0;
-for (const v of videos) {
+// Longest videos first (seminars, moot days, live sessions), Shorts last: they gain most from timestamps.
+const queue = [...videos].sort((a, b) => (b.seconds || 0) - (a.seconds || 0));
+for (const v of queue) {
   if (done >= limit) break;
   if (has(v.id) && !flag('force')) continue;
   if (status[v.id] && status[v.id].state === 'no-captions' && !flag('force')) continue;

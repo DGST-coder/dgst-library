@@ -439,7 +439,7 @@
     const tabs = main.querySelectorAll('.tabs button');
     const show = k => { tabs.forEach(b => b.setAttribute('aria-selected', b.dataset.tab === k)); renderTab(v, e, k); };
     tabs.forEach(b => b.addEventListener('click', () => show(b.dataset.tab)));
-    show(tab || (v.segmentCount ? 'chapters' : 'find'));
+    show(tab || (v.segmentCount || (v.descChapters && v.descChapters.length) ? 'chapters' : 'find'));
     $('#bm').addEventListener('click', () => { const u2 = user(); if (u2.bookmarks[v.id]) delete u2.bookmarks[v.id]; else u2.bookmarks[v.id] = new Date().toISOString(); saveUser(u2); $('#bm').textContent = u2.bookmarks[v.id] ? '★ Bookmarked' : '☆ Bookmark'; });
     $('#share').addEventListener('click', () => copy(learnLink(v.id)));
     $('#waShare').addEventListener('click', () => shareAny(v.title + ' | DGST Knowledge Library', learnLink(v.id)));
@@ -467,7 +467,8 @@
         <hr style="border:0;border-top:1px solid var(--line);margin:14px 0"><form id="allForm"><label for="allq"><b>Search the whole DGST channel</b></label><div class="ctrl" style="margin-top:8px"><input class="input" id="allq" type="search" style="flex:1"><button class="btn sm">Search</button></div></form>`;
     } else if (k === 'chapters') {
       const ch = (e && e.chapters && e.chapters.length) ? e.chapters : null;
-      if (ch) h = draftBanner + '<ol class="chapters">' + ch.map(c => '<li>' + tsButton(c.t) + '<span>' + esc(c.title) + '</span></li>').join('') + '</ol>';
+      if (!ch && v.descChapters && v.descChapters.length) h = '<p class="note">Timings as written by DGST in the YouTube description. Tap a time to jump there.</p><ol class="chapters">' + v.descChapters.map(c => '<li>' + tsButton(c.t) + '<span>' + esc(c.title) + '</span></li>').join('') + '</ol>';
+      else if (ch) h = draftBanner + '<ol class="chapters">' + ch.map(c => '<li>' + tsButton(c.t) + '<span>' + esc(c.title) + '</span></li>').join('') + '</ol>';
       else if (segs.length) h = '<p class="note">Chapters are prepared after review. Meanwhile, jump through the transcript:</p><ol class="chapters">' + segs.filter((s, i) => i % 10 === 0).map(s => '<li>' + tsButton(s.t) + '<span>' + esc(s.text.slice(0, 110)) + '…</span></li>').join('') + '</ol>';
       else h = '<p>Chapters will appear here once the authorised transcript is imported and DGST approves them. Nothing is guessed in the meantime.</p>';
     } else if (k === 'summary') {
