@@ -2,17 +2,17 @@
  "6YGITx2C_94": {
   "state": "error",
   "error": "YouTube API GET captions/AUieDaateVKuRLal9wZoP5EyjCXb8JLHIrmy84_uT_SCBRG1x00 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
-  "checkedAt": "2026-12-21T09:16:37.446Z"
+  "checkedAt": "2026-12-21T09:18:14.362Z"
  },
  "HR9olVbQR4U": {
   "state": "error",
   "error": "YouTube API GET captions/AUieDaZotitpIALFyf-af96KhGrSSm82pEJmS3C11R0EKB5Powg 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
-  "checkedAt": "2026-12-21T09:16:37.770Z"
+  "checkedAt": "2026-12-21T09:18:14.807Z"
  },
  "Xy7TUVj2EGU": {
   "state": "error",
   "error": "YouTube API GET captions/AUieDaYaDc8UjeN40I8Sg0Us0DgAUMSJlyLzCTpRH-euzDfftN0 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
-  "checkedAt": "2026-12-21T09:16:38.028Z"
+  "checkedAt": "2026-12-21T09:18:15.166Z"
  },
  "s5FKhF9ndL8": {
   "state": "error",
