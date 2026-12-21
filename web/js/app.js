@@ -115,7 +115,7 @@
     for (const v of LIB.videos) for (const c of v.categories) m[c.id] = (m[c.id] || 0) + 1;
     return m;
   }
-  const FEAT = [['', 'All'], ['itc', 'ITC'], ['judgments', 'Judgments'], ['notices', 'Notices'], ['ibc', 'IBC'], ['rcm', 'RCM'], ['moot', 'MOOT'], ['labour', 'Labour Codes'], ['workscontract', 'Works Contract'], ['events', 'DGST Events'], ['limitation', 'Condonation & Limitation']];
+  const FEAT = [['', 'All'], ['itc', 'ITC'], ['judgments', 'Judgments'], ['notices', 'Notices'], ['ibc', 'IBC'], ['rcm', 'RCM'], ['moot', 'MOOT'], ['labour', 'Labour Codes'], ['workscontract', 'Works Contract'], ['events', 'DGST Events'], ['appreciation', 'Voices of Appreciation'], ['limitation', 'Condonation & Limitation']];
   function fcard(v) {
     const top = (S.ctxCat && v.categories.find(c => c.id === S.ctxCat)) || v.categories.find(c => c.coverage === 'main') || v.categories[0];
     const sp = v.speakers.length ? ' · ' + v.speakers.map(x => esc(spkName(x.id))).join(', ') : '';
@@ -163,7 +163,7 @@
           </div>
           ${art}
         </div>
-        <nav class="hnav" aria-label="Library sections"><a href="#topics">Subjects</a><a href="#lectures">Lectures</a><a href="#topic-moot">Moot Tribunals</a><a href="#topic-labour">Labour Codes</a><a href="#topic-workscontract">Works Contract</a><a href="#topic-events">DGST Events</a><a href="#speakers">Speakers</a><a href="#mine">My library</a><a href="#help">How to use</a></nav>
+        <nav class="hnav" aria-label="Library sections"><a href="#topics">Subjects</a><a href="#lectures">Lectures</a><a href="#topic-moot">Moot Tribunals</a><a href="#topic-labour">Labour Codes</a><a href="#topic-workscontract">Works Contract</a><a href="#topic-events">DGST Events</a><a href="#topic-appreciation">Voices of Appreciation</a><a href="#speakers">Speakers</a><a href="#mine">My library</a><a href="#help">How to use</a></nav>
       </section>
       <section class="featured">
         <div class="fhead"><div><p class="eyebrow">Keep learning</p><h2>Featured lectures</h2><p class="note">The latest sessions from the DGST archive.</p></div><a class="fopen" href="#lectures">Open full library</a></div>
@@ -336,6 +336,9 @@
     S.ctxCat = id;
     const vids = LIB.videos.filter(v => v.categories.some(k => k.id === id));
     if (id === 'moot') return viewMoot(c, vids);
+    if (id === 'appreciation') { setNav('#topic-appreciation');
+      main.innerHTML = '<h1 style="margin-top:24px">Voices of Appreciation</h1><p class="note">Words of appreciation and recognition for DGST from distinguished guests, public figures and senior members of the profession (' + vids.length + ' videos).</p><div class="vgrid">' +
+        vids.sort((a, b) => b.publishDate.localeCompare(a.publishDate)).map(vcard).join('') + '</div>'; return; }
     listView(c.label, vids.length + ' video' + (vids.length === 1 ? '' : 's') + '. “Main topic” means the subject is named in the video’s title; “also discussed” means it is not in the title but the description discusses it more than once. A single passing mention is not enough to list a video here, but search still finds it.', vids, v => v.categories.some(k => k.id === id && k.coverage === 'main'));
   }
   function viewSpeakers() {
