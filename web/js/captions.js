@@ -20,6 +20,7 @@
     const text = String(raw || '').replace(/\r/g, '').replace(/^\uFEFF/, '');
     const blocks = text.split(/\n\s*\n/);
     const cues = [];
+    let prevLines = [];
     for (const b of blocks) {
       const lines = b.split('\n').filter(l => l.trim() !== '');
       if (!lines.length) continue;
@@ -30,7 +31,11 @@
       if (tl.includes('-->')) { [s, e] = tl.split('-->').map(x => x.trim().split(/\s+/)[0]); }
       else { [s, e] = tl.split(','); }  // SBV: 0:00:01.000,0:00:04.000
       const start = toSec(s), end = toSec(e);
-      const body = clean(lines.slice(i + 1).join(' '));
+      // YouTube auto-captions roll: each cue repeats the previous cue's line, then adds a new one.
+      const own = lines.slice(i + 1).map(clean).filter(Boolean);
+      const fresh = own.filter(l => !prevLines.includes(l));
+      prevLines = own;
+      const body = fresh.join(' ');
       if (!isNaN(start) && body) cues.push({ start, end: isNaN(end) ? start : end, text: body });
     }
     // auto-captions repeat rolling lines - drop exact consecutive duplicates
