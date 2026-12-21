@@ -51,27 +51,37 @@ if (opt('from-folder')) {
 // Preference: DGST's own uploaded captions first, then YouTube auto-captions.
 const rank = t => (t.snippet.trackKind === 'standard' ? 0 : 10) + (/^en/.test(t.snippet.language) ? 0 : 1);
 const limit = Number(opt('limit', 30));
-let done = 0;
+let done = 0, tried = 0, failsInRow = 0;
+// Some tracks refuse a converted format ("Unsupported Output Format"): try vtt, srt, then the track's own format.
+async function download(id) {
+  let last;
+  for (const tfmt of ['vtt', 'srt', null]) {
+    try { return await ytAuthed('GET', 'captions/' + id, tfmt ? { tfmt } : {}); }
+    catch (e) { last = e; if (!/Unsupported Output Format/i.test(e.message)) throw e; }
+  }
+  throw last;
+}
 // Longest videos first (seminars, moot days, live sessions), Shorts last: they gain most from timestamps.
 const queue = [...videos].sort((a, b) => (b.seconds || 0) - (a.seconds || 0));
 for (const v of queue) {
-  if (done >= limit) break;
+  if (done >= limit || tried >= limit * 2) break; // failures count too, so a bad run can't spend the day's quota
   if (has(v.id) && !flag('force')) continue;
   if (status[v.id] && status[v.id].state === 'no-captions' && !flag('force')) continue;
+  tried++;
   try {
     const list = await ytAuthed('GET', 'captions', { part: 'snippet', videoId: v.id });
     const tracks = (list.items || []).filter(t => t.snippet.status !== 'failed').sort((a, b) => rank(a) - rank(b));
     if (!tracks.length) { status[v.id] = { state: 'no-captions', checkedAt: new Date().toISOString() }; continue; }
     const t = tracks[0];
-    const raw = await ytAuthed('GET', 'captions/' + t.id, { tfmt: 'srt' });
+    const raw = await download(t.id);
     const ok = save(v, raw, { source: 'YouTube Data API captions.download (channel owner)', lang: t.snippet.language, trackKind: t.snippet.trackKind === 'asr' ? 'auto' : 'manual' });
     if (!ok) status[v.id] = { state: 'empty-track', checkedAt: new Date().toISOString() };
-    done++;
+    done++; failsInRow = 0;
     console.log('Transcript:', v.id, t.snippet.language, t.snippet.trackKind);
   } catch (e) {
     status[v.id] = { state: 'error', error: String(e.message).slice(0, 300), checkedAt: new Date().toISOString() };
     console.error('Failed', v.id, e.message);
-    if (/quotaExceeded/.test(e.message)) break;
+    if (/quotaExceeded/.test(e.message) || ++failsInRow >= 3) break;
   }
 }
 writeJSON(statusFile, status);
