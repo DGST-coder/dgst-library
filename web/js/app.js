@@ -194,16 +194,17 @@
         </div>
         <nav class="hnav" aria-label="Library sections"><a href="#topics">Subjects</a><a href="#lectures">Lectures</a><a href="#topic-moot">Moot Tribunal</a><a href="#topic-labour">Labour Codes</a><a href="#topic-workscontract">Works Contract</a><a href="#topic-events">Events</a><a href="#topic-invitations">Invitations</a><a href="#topic-appreciation">Appreciation</a><a href="#speakers">Speakers</a><a href="#mine">My library</a><a href="#help">How to use</a></nav>
       </section>
+      <section class="featured cta-top">
+        <div class="ctaband"><div><p class="eyebrow">🔔 Never miss a session</p><h2>Join the DGST community on YouTube</h2><p>New lectures, judgment discussions and Moot Tribunal hearings every week. Subscribe and turn on the bell 🔔 to be notified.</p></div>
+          <div class="ctabtns"><a class="subbtn big" href="${SUB_URL}" target="_blank" rel="noopener">Subscribe &amp; press the 🔔 bell</a><button class="wabtn big" id="homeShare">Share the library on WhatsApp</button></div></div>
+      </section>
       <section class="featured">
         <div class="fhead"><div><p class="eyebrow">Keep learning</p><h2>Featured lectures</h2><p class="note">The latest sessions from the DGST archive.</p></div><a class="fopen" href="#lectures">Open full library</a></div>
         <div class="fchips" id="fchips">${FEAT.map(([id, l]) => '<button data-f="' + id + '"' + (id === '' ? ' class="on"' : '') + '>' + l + '</button>').join('')}</div>
         <div class="fgrid" id="fgrid"></div>
         <div class="fmore"><a class="fall" id="fall" href="#lectures"></a></div>
       </section>
-      <section class="featured alt">
-        <div class="ctaband"><div><p class="eyebrow">Never miss a session</p><h2>Join the DGST community on YouTube</h2><p>New lectures, judgment discussions and Moot Tribunal hearings every week. Subscribe and turn on the bell 🔔 to be notified.</p></div>
-          <div class="ctabtns"><a class="subbtn big" href="${SUB_URL}" target="_blank" rel="noopener">Subscribe on YouTube</a><button class="wabtn big" id="homeShare">Share the library on WhatsApp</button></div></div>
-      </section>
+
       <section class="featured">
         <div class="fhead"><div><p class="eyebrow">Browse</p><h2>Subjects</h2></div><a class="fopen" href="#topics">All ${T.CATEGORIES.length} subjects</a></div>
         <div class="subjects">${ranked.slice(0, 12).map(c => '<a href="#topic-' + c.id + '"><b>' + esc(c.label) + '</b><span>' + counts[c.id] + ' lectures</span></a>').join('')}</div>
