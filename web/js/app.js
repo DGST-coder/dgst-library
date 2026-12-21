@@ -71,10 +71,30 @@
   }
   const visibleEnr = id => { const e = ENR[id]; if (!e) return null; if (e.status === 'approved' || (C.showDrafts && e.status === 'draft')) return e; return null; };
 
+  // ---------- sharing (WhatsApp / native share) and subscribe ----------
+  const CHANNEL = 'https://www.youtube.com/@DelhiGSTProfessionals';
+  const SUB_URL = CHANNEL + '?sub_confirmation=1';
+  const pageLink = hash => (siteBase() || (location.origin + location.pathname)) + (hash || '');
+  function waShare(text, url) { window.open('https://wa.me/?text=' + encodeURIComponent(text + '\n' + url), '_blank', 'noopener'); }
+  async function shareAny(title, url) {
+    if (navigator.share) { try { await navigator.share({ title, text: title, url }); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+    waShare(title, url);
+  }
+  function shareBar(title, hash) {
+    return '<div class="sharebar"><button class="wabtn" data-wa="' + esc(hash) + '" data-title="' + esc(title) + '">Share on WhatsApp</button>' +
+      '<button class="btn alt sm" data-copylink="' + esc(hash) + '">Copy link</button>' +
+      '<a class="subbtn sm" href="' + SUB_URL + '" target="_blank" rel="noopener">Subscribe on YouTube</a></div>';
+  }
+  function bindShare(root) {
+    root.querySelectorAll('[data-wa]').forEach(b => b.addEventListener('click', () => waShare('DGST Knowledge Library – ' + b.dataset.title, pageLink(b.dataset.wa))));
+    root.querySelectorAll('[data-copylink]').forEach(b => b.addEventListener('click', () => copy(pageLink(b.dataset.copylink))));
+  }
+
   // ---------- shared pieces ----------
   function thumb(v, t) {
     const dur = v.seconds ? '<span class="dur">' + fmtT(v.seconds) + '</span>' : '';
-    const badge = v.type !== 'video' ? '<span class="badge">' + esc(TYPE_LABEL[v.type]) + '</span>' : '';
+    const isNew = v.publishDate && (Date.now() - new Date(v.publishDate).getTime()) < 14 * 864e5;
+    const badge = (isNew ? '<span class="badge new">NEW</span>' : '') + (v.type !== 'video' ? '<span class="badge' + (isNew ? ' second' : '') + '">' + esc(TYPE_LABEL[v.type]) + '</span>' : '');
     if (C.thumbnails) return '<div class="thumb"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + esc(v.id) + '/hqdefault.jpg">' + badge + dur + '</div>';
     return '<div class="thumb"><div class="noimg">' + esc(TYPE_LABEL[v.type]) + (t != null ? ' · from ' + fmtT(t) : '') + '</div>' + dur + '</div>';
   }
@@ -168,7 +188,7 @@
             <p class="mission">Come, be a part of the DGST family. Discover your potential, pursue your passion for learning and create your own space in the professional world.</p>
             <p class="tagline">Learn. Evolve. Excel. Together with DGST.</p>
             <form class="hsearch" id="heroSearch" role="search"><label class="sr" for="hq">Search lectures</label><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input id="hq" type="search" placeholder="Search lectures: Section 74, RCM, अपील, SV Sir ITC" enterkeyhint="search"><button>Search</button></form>
-            <div class="explore"><span>Explore:</span><button data-q="ITC">ITC</button><button data-q="Section 16">Section 16</button><button data-q="IBC GST">IBC &amp; GST</button><button data-q="RCM">RCM</button><a href="#topic-moot">MOOT</a><a href="#lectures">Full library</a></div>
+            <div class="explore"><span>Explore:</span><button data-q="ITC">ITC</button><button data-q="Section 16">Section 16</button><button data-q="IBC GST">IBC &amp; GST</button><button data-q="RCM">RCM</button><a href="#topic-moot">MOOT</a><a href="#lectures">Full library</a></div><div class="hsub"><a class="subbtn" href="${SUB_URL}" target="_blank" rel="noopener">▶ Subscribe to DGST on YouTube</a><button class="wabtn" id="heroShare">Share on WhatsApp</button></div>
           </div>
           ${art}
         </div>
@@ -181,6 +201,10 @@
         <div class="fmore"><a class="fall" id="fall" href="#lectures"></a></div>
       </section>
       <section class="featured alt">
+        <div class="ctaband"><div><p class="eyebrow">Never miss a session</p><h2>Join the DGST community on YouTube</h2><p>New lectures, judgment discussions and Moot Tribunal hearings every week. Subscribe and turn on the bell 🔔 to be notified.</p></div>
+          <div class="ctabtns"><a class="subbtn big" href="${SUB_URL}" target="_blank" rel="noopener">Subscribe on YouTube</a><button class="wabtn big" id="homeShare">Share the library on WhatsApp</button></div></div>
+      </section>
+      <section class="featured">
         <div class="fhead"><div><p class="eyebrow">Browse</p><h2>Subjects</h2></div><a class="fopen" href="#topics">All ${T.CATEGORIES.length} subjects</a></div>
         <div class="subjects">${ranked.slice(0, 12).map(c => '<a href="#topic-' + c.id + '"><b>' + esc(c.label) + '</b><span>' + counts[c.id] + ' lectures</span></a>').join('')}</div>
       </section>
@@ -198,6 +222,8 @@
       document.querySelectorAll('#fchips button').forEach(b => b.classList.toggle('on', b.dataset.f === cat));
     };
     document.querySelectorAll('#fchips button').forEach(b => b.addEventListener('click', () => showF(b.dataset.f)));
+    $('#heroShare').addEventListener('click', () => shareAny('DGST Knowledge Library – every DGST lecture, judgment and Moot Tribunal, searchable and free', pageLink('')));
+    $('#homeShare').addEventListener('click', () => shareAny('DGST Knowledge Library – every DGST lecture, judgment and Moot Tribunal, searchable and free', pageLink('')));
     showF('');
     $('#heroSearch').addEventListener('submit', e => { e.preventDefault(); go($('#hq').value); });
   }
@@ -302,10 +328,11 @@
   function listView(title, intro, vids, mainFn) {
     const mainV = vids.filter(mainFn), refV = vids.filter(v => !mainFn(v));
     const byDate = (a, b) => b.publishDate.localeCompare(a.publishDate);
-    main.innerHTML = '<h1 style="margin-top:24px">' + esc(title) + '</h1><p class="note">' + intro + '</p>' +
+    main.innerHTML = '<h1 style="margin-top:24px">' + esc(title) + '</h1><p class="note">' + intro + '</p>' + shareBar(title, location.hash) +
       (mainV.length ? '<h2>Main topic of the video (' + mainV.length + ')</h2><div class="vgrid">' + mainV.sort(byDate).map(vcard).join('') + '</div>' : '') +
       (refV.length ? '<h2>Also discussed in (' + refV.length + ')</h2><div class="vgrid">' + refV.sort(byDate).map(vcard).join('') + '</div>' : '') +
       (!vids.length ? '<div class="empty"><h3>No video in this subject yet.</h3><p>This subject has no matching lecture in the current data. It is listed so DGST can see the gap.</p></div>' : '');
+    bindShare(main);
   }
   // Moot Tribunal tab: hearings grouped by the type of appeal, so a member can go straight to an issue.
   const MOOT_GROUPS = [
@@ -336,7 +363,8 @@
     if (rest.length) { nav.push('<a class="cat" href="#mg9" data-jump="mg9">Full Moot Tribunal sessions and highlights<em>' + rest.length + '</em></a>');
       parts.push('<h2 id="mg9">Full Moot Tribunal sessions and highlights (' + rest.length + ')</h2><div class="vgrid">' + rest.sort(byDate).map(vcard).join('') + '</div>'); }
     main.innerHTML = '<h1 style="margin-top:24px">' + esc(c.label) + '</h1><p class="note">' + vids.length +
-      ' DGST Moot Tribunal hearings and sessions, grouped by the type of appeal. Each hearing is listed once, under its main issue.</p><div class="cats">' + nav.join('') + '</div>' + parts.join('');
+      ' DGST Moot Tribunal hearings and sessions, grouped by the type of appeal. Each hearing is listed once, under its main issue.</p>' + shareBar('Moot Tribunal hearings', '#topic-moot') + '<div class="cats">' + nav.join('') + '</div>' + parts.join('');
+    bindShare(main);
     main.querySelectorAll('[data-jump]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const t = document.getElementById(a.dataset.jump); if (t) t.scrollIntoView({ behavior: 'smooth' }); }));
   }
   function viewTopic(id) {
@@ -347,7 +375,8 @@
     if (id === 'moot') return viewMoot(c, vids);
     if (id === 'appreciation') { setNav('#topic-appreciation');
       main.innerHTML = '<h1 style="margin-top:24px">Voices of Appreciation</h1><p class="note">Words of appreciation and recognition for DGST from distinguished guests, public figures and senior members of the profession (' + vids.length + ' videos).</p><div class="vgrid">' +
-        vids.sort((a, b) => b.publishDate.localeCompare(a.publishDate)).map(vcard).join('') + '</div>'; return; }
+        vids.sort((a, b) => b.publishDate.localeCompare(a.publishDate)).map(vcard).join('') + '</div>';
+      main.querySelector('.note').insertAdjacentHTML('afterend', shareBar('Voices of Appreciation', '#topic-appreciation')); bindShare(main); return; }
     listView(c.label, vids.length + ' video' + (vids.length === 1 ? '' : 's') + '. “Main topic” means the subject is named in the video’s title; “also discussed” means it is not in the title but the description discusses it more than once. A single passing mention is not enough to list a video here, but search still finds it.', vids, v => v.categories.some(k => k.id === id && k.coverage === 'main'));
   }
   function viewSpeakers() {
@@ -390,8 +419,10 @@
           <div style="margin:8px 0">${catTags(v, 8)}</div>
           <div class="actions">
             <button class="btn alt sm" id="bm">${u.bookmarks[v.id] ? '★ Bookmarked' : '☆ Bookmark'}</button>
-            <button class="btn alt sm" id="share">Copy learning link</button>
-            <a class="btn alt sm" href="${ytUrl(v.id)}" target="_blank" rel="noopener">Open on YouTube</a>
+            <button class="wabtn" id="waShare">Share on WhatsApp</button>
+            <button class="btn alt sm" id="share">Copy link</button>
+            <a class="btn alt sm" href="${ytUrl(v.id)}" target="_blank" rel="noopener">Watch on YouTube</a>
+            <a class="subbtn sm" href="${SUB_URL}" target="_blank" rel="noopener">Subscribe</a>
           </div>
         </div>
         <div class="lmore">
@@ -410,6 +441,8 @@
     show(tab || (v.segmentCount ? 'chapters' : 'find'));
     $('#bm').addEventListener('click', () => { const u2 = user(); if (u2.bookmarks[v.id]) delete u2.bookmarks[v.id]; else u2.bookmarks[v.id] = new Date().toISOString(); saveUser(u2); $('#bm').textContent = u2.bookmarks[v.id] ? '★ Bookmarked' : '☆ Bookmark'; });
     $('#share').addEventListener('click', () => copy(learnLink(v.id)));
+    $('#waShare').addEventListener('click', () => shareAny(v.title + ' | DGST Knowledge Library', learnLink(v.id)));
+    document.title = v.title + ' | DGST Knowledge Library';
     if (C.embed) {
       player = null; playerReady = false; pendingSeek = null; clearInterval(progTimer);
       loadYT(() => {
@@ -680,10 +713,13 @@
   }
 
   // ---------- router ----------
+  const fs = document.getElementById('footShare');
+  if (fs) fs.addEventListener('click', e => { e.preventDefault(); shareAny('DGST Knowledge Library – every DGST lecture, judgment and Moot Tribunal, searchable and free', pageLink('')); });
   function route() {
     const h = location.hash.replace(/^#/, '');
     window.scrollTo(0, 0);
     S.ctxCat = '';
+    document.title = 'DGST Knowledge Library | Delhi GST Professionals – GST lectures, judgments & Moot Tribunal';
     document.body.classList.toggle('home', !h || h === 'home' || !/^(search|lectures|topics|speakers|mine|help|status|admin|topic-|speaker-|watch-)/.test(h));
     if (!h || h === 'home') return viewHome();
     if (h === 'search') return viewSearch();

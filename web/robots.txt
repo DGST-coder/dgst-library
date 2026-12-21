@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dgst-coder.github.io/dgst-library/sitemap.xml

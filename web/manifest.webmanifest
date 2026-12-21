@@ -1,0 +1,23 @@
+{
+ "name": "DGST Knowledge Library",
+ "short_name": "DGST Library",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0a2246",
+ "theme_color": "#0a2246",
+ "description": "Search every Delhi GST Professionals lecture by topic, section, judgment or speaker.",
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

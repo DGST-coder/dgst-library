@@ -65,6 +65,13 @@ const lib = {
   playlists, videos
 };
 fs.writeFileSync(path.join(outDir, 'library.json'), JSON.stringify(lib));
+// Sitemap for search engines: the home page plus one permanent link (?v=) per video.
+{
+  const site = 'https://dgst-coder.github.io/dgst-library/';
+  const urls = [`<url><loc>${site}</loc><changefreq>daily</changefreq><priority>1.0</priority></url>`].concat(
+    videos.map(v => `<url><loc>${site}?v=${encodeURIComponent(v.id)}</loc>${v.publishDate ? `<lastmod>${String(v.publishDate).slice(0, 10)}</lastmod>` : ''}</url>`));
+  fs.writeFileSync(path.join(root, 'web', 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.join('\n') + '\n</urlset>\n');
+}
 fs.writeFileSync(path.join(outDir, 'enrichment.json'), JSON.stringify(enrichment));
 const withTr = videos.filter(v => v.segmentCount).length;
 console.log(`library.json: ${videos.length} videos, ${withTr} with transcripts, ${Object.keys(enrichment).length} enrichment records`);
