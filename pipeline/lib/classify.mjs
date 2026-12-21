@@ -121,6 +121,11 @@ export function classifyVideo({ title, description, playlists = [], transcriptTe
     coverage: catsTitle.has(h.id) ? 'main' : 'reference',
     rule: catsTitle.get(h.id) || h.rule
   }));
+  // Standing rule (DGST, 21 Dec 2026): counsel, judges and other participants in a Moot Tribunal
+  // are not "speakers". A Moot Tribunal video is listed only under the Moot Tribunal subject, with no
+  // speaker. Mixed live sessions (a moot plus lectures) keep their lecture speakers.
+  const mootOnly = categories.some(c => c.id === 'moot' && c.coverage === 'main') && !/\blive\b|\bsession\b/i.test(title);
+  if (mootOnly) spk = [];
   if (spk.some(s => s.id === 'sushil-verma')) categories.push({ id: 'svsir', coverage: 'main', rule: 'speaker: Adv. Sushil Verma' });
 
   return {
