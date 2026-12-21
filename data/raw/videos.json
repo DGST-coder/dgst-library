@@ -1,5 +1,20 @@
 [
  {
+  "id": "ZdgTgIRsf94",
+  "type": "video",
+  "title": "9 December 2026",
+  "description": "",
+  "descriptionTruncated": false,
+  "publishDate": "2026-12-21",
+  "seconds": 733,
+  "views": 10,
+  "captions": [],
+  "notesLinks": [],
+  "playlists": [],
+  "firstSeen": "2026-12-21T01:55:45.927Z",
+  "source": "YouTube Data API v3"
+ },
+ {
   "id": "qcubaM-uANw",
   "type": "video",
   "title": "Untitled video",
@@ -7,7 +22,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-12-20",
   "seconds": 97,
-  "views": 10,
+  "views": 48,
   "captions": [],
   "notesLinks": [],
   "playlists": [],
@@ -22,7 +37,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-12-19",
   "seconds": 10388,
-  "views": 296,
+  "views": 652,
   "captions": [
    {
     "lang": "hi",
@@ -44,7 +59,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-12-16",
   "seconds": 181,
-  "views": 95,
+  "views": 101,
   "captions": [
    {
     "lang": "en",
@@ -64,7 +79,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-12-16",
   "seconds": 850,
-  "views": 208,
+  "views": 211,
   "captions": [
    {
     "lang": "en",
@@ -84,7 +99,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-12-15",
   "seconds": 235,
-  "views": 110,
+  "views": 112,
   "captions": [
    {
     "lang": "en",
@@ -104,7 +119,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-11-29",
   "seconds": 238,
-  "views": 93,
+  "views": 94,
   "captions": [
    {
     "lang": "en",
@@ -124,7 +139,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-11-28",
   "seconds": 344,
-  "views": 103,
+  "views": 105,
   "captions": [
    {
     "lang": "en",
@@ -164,7 +179,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-11-21",
   "seconds": 664,
-  "views": 225,
+  "views": 226,
   "captions": [
    {
     "lang": "en",
@@ -184,7 +199,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-11-18",
   "seconds": 745,
-  "views": 808,
+  "views": 809,
   "captions": [
    {
     "lang": "en",
@@ -204,7 +219,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-11-17",
   "seconds": 170,
-  "views": 84,
+  "views": 85,
   "captions": [
    {
     "lang": "en",
@@ -224,7 +239,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-11-14",
   "seconds": 3044,
-  "views": 520,
+  "views": 522,
   "captions": [
    {
     "lang": "en",
@@ -272,7 +287,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-11-14",
   "seconds": 3568,
-  "views": 501,
+  "views": 502,
   "captions": [
    {
     "lang": "en",
@@ -424,7 +439,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-10-31",
   "seconds": 857,
-  "views": 846,
+  "views": 848,
   "captions": [
    {
     "lang": "hi",
@@ -524,7 +539,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-10-24",
   "seconds": 7155,
-  "views": 2053,
+  "views": 2055,
   "captions": [
    {
     "lang": "hi",
@@ -568,7 +583,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-10-22",
   "seconds": 1567,
-  "views": 566,
+  "views": 567,
   "captions": [
    {
     "lang": "en",
@@ -632,7 +647,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-10-17",
   "seconds": 5483,
-  "views": 785,
+  "views": 786,
   "captions": [
    {
     "lang": "en",
@@ -694,7 +709,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-10-06",
   "seconds": 448,
-  "views": 952,
+  "views": 953,
   "captions": [
    {
     "lang": "en",
@@ -799,7 +814,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-09-26",
   "seconds": 951,
-  "views": 451,
+  "views": 454,
   "captions": [
    {
     "lang": "en",
@@ -979,7 +994,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-09-14",
   "seconds": 14433,
-  "views": 3317,
+  "views": 3322,
   "captions": [
    {
     "lang": "hi",
@@ -1022,7 +1037,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-08-29",
   "seconds": 554,
-  "views": 190,
+  "views": 191,
   "captions": [
    {
     "lang": "en",
@@ -1044,7 +1059,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-08-27",
   "seconds": 573,
-  "views": 453,
+  "views": 454,
   "captions": [
    {
     "lang": "hi",
@@ -1066,7 +1081,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-08-26",
   "seconds": 253,
-  "views": 204,
+  "views": 205,
   "captions": [
    {
     "lang": "hi",
@@ -1132,7 +1147,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-08-24",
   "seconds": 508,
-  "views": 120,
+  "views": 123,
   "captions": [
    {
     "lang": "en",
@@ -1322,7 +1337,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-08-09",
   "seconds": 644,
-  "views": 544,
+  "views": 545,
   "captions": [
    {
     "lang": "hi",
@@ -1367,7 +1382,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-07-11",
   "seconds": 15550,
-  "views": 660,
+  "views": 661,
   "captions": [
    {
     "lang": "en",
@@ -1523,7 +1538,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-06-15",
   "seconds": 5682,
-  "views": 418,
+  "views": 419,
   "captions": [
    {
     "lang": "hi",
@@ -1545,7 +1560,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-06-13",
   "seconds": 26640,
-  "views": 921,
+  "views": 922,
   "captions": [
    {
     "lang": "hi",
@@ -1633,7 +1648,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-05-20",
   "seconds": 2665,
-  "views": 483,
+  "views": 486,
   "captions": [
    {
     "lang": "hi",
@@ -1675,7 +1690,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-05-20",
   "seconds": 1236,
-  "views": 615,
+  "views": 616,
   "captions": [
    {
     "lang": "hi",
@@ -1820,7 +1835,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-05-07",
   "seconds": 1524,
-  "views": 321,
+  "views": 322,
   "captions": [
    {
     "lang": "hi",
@@ -1860,7 +1875,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-05-07",
   "seconds": 1871,
-  "views": 278,
+  "views": 279,
   "captions": [
    {
     "lang": "en",
@@ -1950,7 +1965,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-05-04",
   "seconds": 1716,
-  "views": 143,
+  "views": 146,
   "captions": [
    {
     "lang": "en",
@@ -2054,7 +2069,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-05-03",
   "seconds": 8965,
-  "views": 269,
+  "views": 270,
   "captions": [
    {
     "lang": "en",
@@ -2294,7 +2309,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-03-21",
   "seconds": 1732,
-  "views": 30,
+  "views": 31,
   "captions": [
    {
     "lang": "en",
@@ -2542,7 +2557,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-03-07",
   "seconds": 742,
-  "views": 141,
+  "views": 144,
   "captions": [
    {
     "lang": "en",
@@ -2586,7 +2601,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-02-19",
   "seconds": 459,
-  "views": 524,
+  "views": 525,
   "captions": [
    {
     "lang": "en",
@@ -2782,7 +2797,7 @@
   "descriptionTruncated": false,
   "publishDate": "2026-01-26",
   "seconds": 263,
-  "views": 181,
+  "views": 182,
   "captions": [
    {
     "lang": "hi",
@@ -3352,7 +3367,7 @@
   "descriptionTruncated": false,
   "publishDate": "2025-06-28",
   "seconds": 867,
-  "views": 309,
+  "views": 311,
   "captions": [
    {
     "lang": "en",
