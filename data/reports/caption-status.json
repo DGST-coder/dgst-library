@@ -28,24 +28,32 @@
   "segments": 381
  },
  "ZU04x5BomUg": {
-  "state": "error",
-  "error": "YouTube API GET captions/AUieDaYePeZkVucqXSTtWpCVCuncs7nDT8BTbAbw85PrQIgOAAA 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
-  "checkedAt": "2026-12-21T09:16:38.545Z"
+  "state": "imported",
+  "source": "YouTube Data API captions.download (channel owner)",
+  "lang": "hi",
+  "trackKind": "auto",
+  "segments": 300
  },
  "UHadKIK-KQc": {
-  "state": "error",
-  "error": "YouTube API GET captions/AUieDaawHQSuHjUkqYNr5eZKTtOaf0GsUkHZHijxt4rZwoS9 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n    ],",
-  "checkedAt": "2026-12-21T09:16:38.837Z"
+  "state": "imported",
+  "source": "YouTube Data API captions.download (channel owner)",
+  "lang": "en-IN",
+  "trackKind": "manual",
+  "segments": 6
  },
  "HaAiuFNEMC4": {
-  "state": "error",
-  "error": "YouTube API GET captions/AUieDaYMjgKgOInj05-bJ8gYlTbI2REfWwETrU1aM-WNA-HDZ4g 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
-  "checkedAt": "2026-12-21T09:16:39.029Z"
+  "state": "imported",
+  "source": "YouTube Data API captions.download (channel owner)",
+  "lang": "hi",
+  "trackKind": "auto",
+  "segments": 281
  },
  "fhsGHGfg260": {
-  "state": "error",
-  "error": "YouTube API GET captions/AUieDaYdWHrc3bd0w62lWuWHqmT7GPJh9NlqZ8Kiicl2a_eREh0 400: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Unsupported Output Format\",\n    \"errors\": [\n      {\n        \"message\": \"Unsupported Output Format\",\n        \"domain\": \"global\",\n        \"reason\": \"badRequest\"\n      }\n   ",
-  "checkedAt": "2026-12-21T09:16:39.184Z"
+  "state": "imported",
+  "source": "YouTube Data API captions.download (channel owner)",
+  "lang": "hi",
+  "trackKind": "auto",
+  "segments": 226
  },
  "2QtDXF7CfAw": {
   "state": "error",

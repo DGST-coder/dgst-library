@@ -1,0 +1,34 @@
+{
+ "videoId": "UHadKIK-KQc",
+ "source": "YouTube Data API captions.download (channel owner)",
+ "lang": "en-IN",
+ "trackKind": "manual",
+ "importedAt": "2026-12-22T13:34:14.832Z",
+ "cueCount": 6,
+ "segments": [
+  {
+   "t": 0,
+   "text": "CA Rashmi Jain - Job Work"
+  },
+  {
+   "t": 1066,
+   "text": "Adv. B B Dewan - RC Cancellation due to Rule 86B"
+  },
+  {
+   "t": 1491,
+   "text": "CA Ankit Mittal - ITC denial for Immovable Property"
+  },
+  {
+   "t": 3189,
+   "text": "Adv. Himanshu Singhal - Applicability of GST on lease hold rights"
+  },
+  {
+   "t": 4280,
+   "text": "CA Mayank Ahuja - Taxability on Society"
+  },
+  {
+   "t": 6773,
+   "text": "Interplay of Two Leading SC judgments on ITC - By SV Sir"
+  }
+ ]
+}
