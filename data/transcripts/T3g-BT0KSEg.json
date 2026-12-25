@@ -1,0 +1,34 @@
+{
+ "videoId": "T3g-BT0KSEg",
+ "source": "YouTube Data API captions.download (channel owner)",
+ "lang": "en",
+ "trackKind": "auto",
+ "importedAt": "2026-12-25T07:42:14.286Z",
+ "cueCount": 11,
+ "segments": [
+  {
+   "t": 27,
+   "text": "Heat. Heat."
+  },
+  {
+   "t": 162,
+   "text": "Heat. Heat. Heat."
+  },
+  {
+   "t": 212,
+   "text": "Oh,"
+  },
+  {
+   "t": 304,
+   "text": "Heat. Heat. up here."
+  },
+  {
+   "t": 364,
+   "text": "Heat. Oh, heat."
+  },
+  {
+   "t": 493,
+   "text": "Heat. Heat. N."
+  }
+ ]
+}
