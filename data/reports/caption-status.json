@@ -1143,5 +1143,12 @@
  "uGlLXrGlOw4": {
   "state": "no-captions",
   "checkedAt": "2026-12-21T09:17:14.114Z"
+ },
+ "owwidIbW9D4": {
+  "state": "imported",
+  "source": "YouTube Data API captions.download (channel owner)",
+  "lang": "en",
+  "trackKind": "auto",
+  "segments": 14
  }
 }
