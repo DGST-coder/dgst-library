@@ -12,6 +12,7 @@
       "litigation"
     ],
     "addCategories": [
+      "live",
       "pos"
     ]
   },
@@ -199,6 +200,11 @@
     ],
     "removeCategories": [
       "moot"
+    ]
+  },
+  "uPJFbzEeJLM": {
+    "addCategories": [
+      "live"
     ]
   }
 }
