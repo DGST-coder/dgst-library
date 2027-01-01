@@ -126,6 +126,12 @@
     for (const p of parts) { const lp = p.toLowerCase(); const s = words.reduce((a, w) => a + (lp.includes(w.toLowerCase()) ? 1 : 0), 0); if (s > bs) { bs = s; best = p; } }
     return best.length > 260 ? best.slice(0, 257) + '…' : best;
   }
+  // Moot hearings, Live Sessions and Others are listed only under their own tab.
+  function inSubject(v, id) {
+    const has = k => v.categories.some(c => c.id === k);
+    if (!has(id)) return false;
+    return ['moot', 'live', 'others'].includes(id) || !(has('moot') || has('live') || has('others'));
+  }
   // DGST Series tab in the top menu
   const mootTab = document.querySelector('header .nav a[href="#topic-moot"]');
   if (mootTab) mootTab.insertAdjacentHTML('afterend', '<a href="#topic-live">Live Sessions</a><a href="#topic-series">DGST Series</a>');
@@ -137,7 +143,7 @@
   const TRIES = ['Show all videos on ITC', 'Where did SV Sir explain Section 16(2)(c)?', 'RCM self-invoicing', 'ISD distribution', 'Judgments on blocked credit', 'Section 74 limitation', 'GST implications under IBC', 'Recent lectures on GSTR-9 and 9C', 'अपील', 'pre deposit', 'GSTAT'];
   function catCounts() {
     const m = {};
-    for (const v of LIB.videos) for (const c of v.categories) m[c.id] = (m[c.id] || 0) + 1;
+    for (const v of LIB.videos) for (const c of v.categories) if (inSubject(v, c.id)) m[c.id] = (m[c.id] || 0) + 1;
     return m;
   }
   const FEAT = [['', 'All'], ['itc', 'ITC'], ['judgments', 'Judgments'], ['notices', 'Notices'], ['ibc', 'IBC'], ['rcm', 'RCM'], ['moot', 'MOOT'], ['labour', 'Labour Codes'], ['workscontract', 'Works Contract'], ['events', 'DGST Events'], ['invitations', 'Invitations'], ['appreciation', 'Voices of Appreciation'], ['limitation', 'Condonation & Limitation']];
@@ -164,11 +170,11 @@
   const NOT_LECTURE = ['moot', 'invitations', 'appreciation', 'others'];
   function isLecture(v) {
     // Full-day LIVE study sessions that include a moot alongside talks stay in Lectures.
-    if (v.categories.some(c => NOT_LECTURE.includes(c.id)) && !(/\blive\b/i.test(v.title) && !v.categories.some(c => c.id === 'invitations'))) return false;
+    if (v.categories.some(c => NOT_LECTURE.includes(c.id) || c.id === 'live')) return false;
     const subj = v.categories.filter(c => c.id !== 'svsir');
     return !(subj.length && subj.every(c => c.id === 'events'));
   }
-  function featList(cat) { return byLatest(LIB.videos.filter(v => v.type !== 'short' && (NOT_LECTURE.includes(cat) || cat === 'events' ? true : isLecture(v)) && (!cat || v.categories.some(c => c.id === cat)))); }
+  function featList(cat) { return byLatest(LIB.videos.filter(v => v.type !== 'short' && (NOT_LECTURE.includes(cat) || cat === 'events' ? true : isLecture(v)) && (!cat || inSubject(v, cat)))); }
   function viewHome() {
     setNav('');
     const vids = LIB.videos;
@@ -241,7 +247,7 @@
       '<div class="fchips" id="ltype">' + [['all', 'All types'], ['video', 'Lectures'], ['live', 'Live sessions'], ['short', 'Shorts']].map(([k, l]) => '<button data-t="' + k + '"' + (k === 'all' ? ' class="on"' : '') + '>' + l + '</button>').join('') + '</div>' +
       '<p class="note" id="lcount"></p><div class="fgrid" id="lgrid"></div></section>';
     const draw = () => {
-      const list = byLatest(LIB.videos.filter(v => isLecture(v) && (type === 'all' || v.type === type) && (!cat || v.categories.some(c => c.id === cat))));
+      const list = byLatest(LIB.videos.filter(v => isLecture(v) && (type === 'all' || v.type === type) && (!cat || inSubject(v, cat))));
       S.ctxCat = cat; $('#lcount').textContent = list.length + ' videos';
       $('#lgrid').innerHTML = list.map(fcard).join('');
       bindSave($('#lgrid'));
@@ -377,7 +383,7 @@
     setNav('#topics');
     const c = T.categoryById(id); if (!c) return viewTopics();
     S.ctxCat = id;
-    const vids = LIB.videos.filter(v => v.categories.some(k => k.id === id));
+    const vids = LIB.videos.filter(v => inSubject(v, id));
     if (id === 'moot') return viewMoot(c, vids);
     if (['series', 'live', 'others'].includes(id)) setNav('#topic-' + id);
     if (id === 'appreciation') { setNav('#topic-appreciation');
