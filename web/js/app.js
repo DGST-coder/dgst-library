@@ -126,6 +126,11 @@
     for (const p of parts) { const lp = p.toLowerCase(); const s = words.reduce((a, w) => a + (lp.includes(w.toLowerCase()) ? 1 : 0), 0); if (s > bs) { bs = s; best = p; } }
     return best.length > 260 ? best.slice(0, 257) + '…' : best;
   }
+  // DGST Series tab in the top menu
+  const mootTab = document.querySelector('header .nav a[href="#topic-moot"]');
+  if (mootTab) mootTab.insertAdjacentHTML('afterend', '<a href="#topic-live">Live Sessions</a><a href="#topic-series">DGST Series</a>');
+  const spkTab = document.querySelector('header .nav a[href="#speakers"]');
+  if (spkTab) spkTab.insertAdjacentHTML('beforebegin', '<a href="#topic-others">Others</a>');
   function setNav(h) { document.querySelectorAll('.nav a').forEach(a => a.toggleAttribute('aria-current', a.getAttribute('href') === h)); if (h) document.querySelectorAll('.nav a[aria-current]').forEach(a => a.setAttribute('aria-current', 'page')); }
 
   // ---------- HOME ----------
@@ -156,7 +161,7 @@
   function byLatest(list) { return [...list].sort((a, b) => b.publishDate.localeCompare(a.publishDate)); }
   // A "lecture" is a teaching session. Moot hearings, invitations, appreciation messages and pure
   // event clips (tributes, opening remarks, visits) have their own tabs and are not mixed in here.
-  const NOT_LECTURE = ['moot', 'invitations', 'appreciation'];
+  const NOT_LECTURE = ['moot', 'invitations', 'appreciation', 'others'];
   function isLecture(v) {
     // Full-day LIVE study sessions that include a moot alongside talks stay in Lectures.
     if (v.categories.some(c => NOT_LECTURE.includes(c.id)) && !(/\blive\b/i.test(v.title) && !v.categories.some(c => c.id === 'invitations'))) return false;
@@ -192,7 +197,7 @@
           </div>
           ${art}
         </div>
-        <nav class="hnav" aria-label="Library sections"><a href="#topics">Subjects</a><a href="#lectures">Lectures</a><a href="#topic-moot">Moot Tribunal</a><a href="#topic-labour">Labour Codes</a><a href="#topic-workscontract">Works Contract</a><a href="#topic-events">Events</a><a href="#topic-invitations">Invitations</a><a href="#topic-appreciation">Appreciation</a><a href="#speakers">Speakers</a><a href="#mine">My library</a><a href="#help">How to use</a></nav>
+        <nav class="hnav" aria-label="Library sections"><a href="#topics">Subjects</a><a href="#lectures">Lectures</a><a href="#topic-moot">Moot Tribunal</a><a href="#topic-live">Live Sessions</a><a href="#topic-series">DGST Series</a><a href="#topic-labour">Labour Codes</a><a href="#topic-workscontract">Works Contract</a><a href="#topic-events">Events</a><a href="#topic-invitations">Invitations</a><a href="#topic-appreciation">Appreciation</a><a href="#topic-others">Others</a><a href="#speakers">Speakers</a><a href="#mine">My library</a><a href="#help">How to use</a></nav>
       </section>
       <section class="featured cta-top">
         <div class="ctaband"><div><p class="eyebrow">🔔 Never miss a session</p><h2>Join the DGST community on YouTube</h2><p>New lectures, judgment discussions and Moot Tribunal hearings every week. Subscribe and turn on the bell 🔔 to be notified.</p></div>
@@ -374,6 +379,7 @@
     S.ctxCat = id;
     const vids = LIB.videos.filter(v => v.categories.some(k => k.id === id));
     if (id === 'moot') return viewMoot(c, vids);
+    if (['series', 'live', 'others'].includes(id)) setNav('#topic-' + id);
     if (id === 'appreciation') { setNav('#topic-appreciation');
       main.innerHTML = '<h1 style="margin-top:24px">Voices of Appreciation</h1><p class="note">Words of appreciation and recognition for DGST from distinguished guests, public figures and senior members of the profession (' + vids.length + ' videos).</p><div class="vgrid">' +
         vids.sort((a, b) => b.publishDate.localeCompare(a.publishDate)).map(vcard).join('') + '</div>';

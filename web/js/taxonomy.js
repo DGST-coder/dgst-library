@@ -86,6 +86,9 @@
     { id: 'ai', label: 'Artificial Intelligence', rx: ['§ai'] },
     { id: 'profdev', label: 'Professional Development', rx: ['professional success', 'career', 'techniques of learning', 'ways to read law', 'learning the law', 'younger minds', 'role of a teacher', 'wisdom from', 'knowledge can do wonders', 'read law'] },
     { id: 'moot', label: 'Moot Tribunal', rx: ['§moot'], minDesc: 1 },
+    { id: 'live', label: 'Live Sessions', rx: ['dgst live', 'session live'] },
+    { id: 'others', label: 'Others', rx: [] },
+    { id: 'series', label: 'DGST Series', rx: ['dgst series'] },
     { id: 'svsir', label: "SV Sir's Sessions", rx: [] } // assigned from detected speaker, not from text
   ];
 
