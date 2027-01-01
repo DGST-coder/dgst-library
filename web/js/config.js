@@ -19,7 +19,7 @@ window.DGST_CONFIG = Object.assign({
   // Show AI drafts that are still awaiting DGST review (prototype only - keep false in production)
   showDrafts: false,
   // false hides the Admin page and its footer link on the public site
-  showAdmin: true,
+  showAdmin: false,
   // Optional server features (see worker/). Leave empty to run as a fully static site.
   askEndpoint: '',      // e.g. 'https://dgst-api.<account>.workers.dev/ask'
   logEndpoint: '',      // e.g. 'https://dgst-api.<account>.workers.dev/log'
