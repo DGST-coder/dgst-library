@@ -83,13 +83,17 @@
   },
   "6YGITx2C_94": {
     "addCategories": [
-      "limitation"
+      "limitation",
+      "live"
     ],
     "speakers": [
       "sushil-verma",
       "narender-ahuja",
       "renu-sharma",
       "kumar-jee-bhat"
+    ],
+    "removeCategories": [
+      "moot"
     ]
   },
   "ZIHDxPaZUIU": {
@@ -130,6 +134,10 @@
   "4hbMwTA3FU8": {
     "addCategories": [
       "appreciation"
+    ],
+    "speakers": [],
+    "removeCategories": [
+      "svsir"
     ]
   },
   "NIF3n1_yTBE": {
@@ -144,7 +152,53 @@
   },
   "nVnSjdH-jGQ": {
     "removeCategories": [
+      "events",
+      "svsir"
+    ],
+    "speakers": [
+      "yugal-goyal"
+    ]
+  },
+  "jAlk5nuOpEY": {
+    "speakers": [
+      "narender-ahuja"
+    ],
+    "removeCategories": [
+      "svsir"
+    ]
+  },
+  "SL33S8nAjzQ": {
+    "addCategories": [
+      "supply"
+    ]
+  },
+  "htiJQpdgcxE": {
+    "removeCategories": [
       "events"
+    ]
+  },
+  "HR9olVbQR4U": {
+    "addCategories": [
+      "live"
+    ],
+    "removeCategories": [
+      "moot"
+    ]
+  },
+  "x5ewtC2jrus": {
+    "addCategories": [
+      "others"
+    ],
+    "removeCategories": [
+      "moot"
+    ]
+  },
+  "Pi9xDaeVZLo": {
+    "addCategories": [
+      "others"
+    ],
+    "removeCategories": [
+      "moot"
     ]
   }
 }
